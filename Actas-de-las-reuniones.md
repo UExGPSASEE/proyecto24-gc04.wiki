@@ -8,11 +8,11 @@
 * Javier González Béjar
 
 💬 Temas de debate:
-1. Ausencia de Sergio Molano García por indisposición.
-2. Incompatibilidad entre la asistencia a las sesiones prácticas y las responsabilidades laborales de Hugo Peña Cantonero.
-3. Desconocimiento de la temática del proyecto de ASEE al no haber tenido lugar el comienzo de las sesiones prácticas.
-4. Elección de Proceso Unificado como modelo del proceso de desarrollo a seguir debido a la experiencia con la que cuentan varios integrantes del grupo que cursaron la asignatura el curso pasado.
-5. Posibilidad de comenzar con los aspectos de la Actividad 1 que son independientes a la temática del proyecto.
+* Ausencia de Sergio Molano García por indisposición.
+* Incompatibilidad entre la asistencia a las sesiones prácticas y las responsabilidades laborales de Hugo Peña Cantonero.
+* Desconocimiento de la temática del proyecto de ASEE al no haber tenido lugar el comienzo de las sesiones prácticas.
+* Elección de Proceso Unificado como modelo del proceso de desarrollo a seguir debido a la experiencia con la que cuentan varios integrantes del grupo que cursaron la asignatura el curso pasado.
+* Posibilidad de comenzar con los aspectos del primer trabajo que son independientes a la temática del proyecto.
 
 💡 Decisiones:
 * Comunicar a Sergio Molano García que debería justificar su ausencia a José Javier Berrocal Olmeda.
