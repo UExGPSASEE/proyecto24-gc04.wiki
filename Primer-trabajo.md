@@ -10,15 +10,53 @@ Con el fin de cumplir de cara a ambas asignaturas con la condición de contar co
 
 El equipo de trabajo está conformado por los siguientes integrantes:
 
-* [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738&course=18527) - alumno de ASEE.
-* [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371&course=18575) - alumno de ASEE y de GPS.
-* [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556&course=18575) - alumno de ASEE y de GPS.
-* [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714&course=18575) - alumno de ASEE y de GPS.
-* [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784&course=18575) - alumno de GPS.
+* [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738) - alumno de ASEE.
+* [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371) - alumno de ASEE y de GPS.
+* [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556) - alumno de ASEE y de GPS.
+* [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714) - alumno de ASEE y de GPS.
+* [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784) - alumno de GPS.
 
-# Definición de la idea o producto a desarrollar
+# Definición del producto a desarrollar
 
-# Definición de los requisitos
+# Definición de los casos de uso
+
+A continuación se definen los casos de uso que conforman la aplicación a desarrollar especificando cuales son estructurales y cuales no.
+
+## Casos de uso estructurales
+
+01. Creación de cuenta de usuario. Permite a los usuarios crear una cuenta personal para posteriormente poder ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación.
+
+02. Inicio o cierre de la sesión de la cuenta de usuario. Permite a los usuarios iniciar sesión con su cuenta de usuario al ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación o cerrarla para regresar a la pantalla de autenticación.
+
+03. Creación de series. Permite a los usuarios con permiso de administración añadir nuevas series a la aplicación.
+
+04. Creación de películas o episodios de serie. Permite a los usuarios con permiso de administración añadir nuevas películas o episodios de serie a la aplicación.
+
+05. Búsqueda de películas, episodios de serie, series o géneros. Permite a los usuarios buscar películas, episodios de serie, series o géneros en función de una cadena de texto.
+
+06. Consulta de películas y series recomendadas a los usuarios. Permite a los usuarios consultar películas y series recomendadas por la aplicación de forma personalizada en función de sus géneros favoritos.
+
+## Casos de uso no estructurales
+
+07. Consulta de los datos del usuario.
+
+08. Modificación de los datos del usuarios.
+
+09. Borrado del usuario.
+
+10. Consulta de los datos de una serie.
+
+11. Modificación de los datos de una serie.
+
+12. Borrado de una serie.
+
+13. Consulta de los datos de una película o un episodio de una serie.
+
+14. Modificación de los datos de una película o un episodio de una serie.
+
+15. Borrado de una película o episodio de una serie.
+
+16. Consulta de películas y series por género.
 
 # Identificación del modelo del proceso de desarrollo a seguir
 
