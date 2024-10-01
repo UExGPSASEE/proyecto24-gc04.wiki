@@ -10,11 +10,11 @@ Con el fin de cumplir de cara a ambas asignaturas con la condición de contar co
 
 El equipo de trabajo está conformado por los siguientes integrantes:
 
-* [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738&course=18527). Alumno de ASEE.
-* [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371&course=18575). Alumno de ASEE y de GPS.
-* [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556&course=18575). Alumno de ASEE y de GPS.
-* [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714&course=18575). Alumno de ASEE y de GPS.
-* [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784&course=18575). Alumno de GPS.
+* [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738&course=18527) - alumno de ASEE.
+* [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371&course=18575) - alumno de ASEE y de GPS.
+* [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556&course=18575) - alumno de ASEE y de GPS.
+* [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714&course=18575) - alumno de ASEE y de GPS.
+* [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784&course=18575) - alumno de GPS.
 
 # Definición de la idea o producto a desarrollar
 
