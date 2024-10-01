@@ -2,13 +2,11 @@
 
 La definición de la empresa de desarrollo software cuya labor se describe en el presente repositorio viene dada ante la necesidad de conformar equipos de trabajo compuestos por 4 integrantes para poder optar a la evaluación continua de las asignaturas Arquitectura Software para Entornos Empresariales (ASEE) y Gestión de Proyectos Software (GPS) del Grado en Ingeniería Informática en la Ingeniería de Software de la Universidad de Extremadura.
 
-El objetivo de la empresa es el de cumplir con las tareas indicadas en ambas asignaturas a lo largo del presente cuatrimestre para poder optar a superar sus correspondientes evaluaciones continuas.
-
-Con el fin de cumplir de cara a ambas asignaturas con la condición de contar con 3 integrantes que cursen ambas asignaturas y un integrante que curse únicamente su asignatura, el equipo de trabajo está conformado por 3 integrantes que cursan ambas asignaturas, un integrante que cursa exclusivamente ASEE y otro integrante que cursa exclusivamente GPS.
+El objetivo de la empresa es el de cumplir con las tareas indicadas en ambas asignaturas a lo largo del presente cuatrimestre para poder optar a superar sus correspondientes evaluaciones continuas, siendo las tareas de ASEE relacionadas con el desarrollo de una aplicación basada en Netflix y las de GPS relacionadas con la planificación de dicho desarrollo.
 
 # Definición del equipo de trabajo
 
-El equipo de trabajo está conformado por los siguientes integrantes:
+Con el fin de cumplir con la condición de ambas asignaturas de contar con 3 integrantes que cursen ambas asignaturas y un integrante que curse únicamente su asignatura, el equipo de trabajo está conformado por 3 integrantes que cursan ambas asignaturas, un integrante que cursa exclusivamente ASEE y otro integrante que cursa exclusivamente GPS:
 
 * [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738) - alumno de ASEE.
 
@@ -20,7 +18,7 @@ El equipo de trabajo está conformado por los siguientes integrantes:
 
 * [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784) - alumno de GPS.
 
-# Definición del producto a desarrollar
+# Definición de la aplicación a desarrollar
 
 # Definición de los casos de uso
 
@@ -28,39 +26,39 @@ A continuación se definen los casos de uso que conforman la aplicación a desar
 
 ## Casos de uso estructurales
 
-01. Creación de cuenta de usuario. Permite a los usuarios crear una cuenta personal para posteriormente poder ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación.
+* Creación de cuenta de usuario. Permite a los usuarios crear una cuenta personal para posteriormente poder ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación.
 
-02. Inicio o cierre de la sesión de cuentas de usuario. Permite a los usuarios iniciar sesión con su cuenta de usuario al ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación o cerrarla para regresar a la pantalla de autenticación.
+* Inicio o cierre de la sesión de cuentas de usuario. Permite a los usuarios iniciar sesión con su cuenta de usuario al ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación o cerrarla para regresar a la pantalla de autenticación.
 
-03. Creación de series. Permite a los usuarios con permiso de administración añadir nuevas series a la aplicación.
+* Creación de series. Permite a los usuarios con permiso de administración añadir nuevas series a la aplicación.
 
-04. Creación de películas o episodios de serie. Permite a los usuarios con permiso de administración añadir nuevas películas o episodios de serie a la aplicación.
+* Creación de películas o episodios de serie. Permite a los usuarios con permiso de administración añadir nuevas películas o episodios de serie a la aplicación.
 
-05. Búsqueda de películas, episodios de serie, series o géneros. Permite a los usuarios buscar películas, episodios de serie, series o géneros en función de una cadena de texto.
+* Búsqueda de películas, episodios de serie, series o géneros. Permite a los usuarios buscar películas, episodios de serie, series o géneros en función de una cadena de texto.
 
-06. Consulta de películas y series recomendadas a los usuarios. Permite a los usuarios consultar películas y series recomendadas por la aplicación de forma personalizada en función de sus géneros favoritos.
+* Consulta de películas y series recomendadas a los usuarios. Permite a los usuarios consultar películas y series recomendadas por la aplicación de forma personalizada en función de sus géneros favoritos.
 
 ## Casos de uso no estructurales
 
-07. Consulta de los datos de cuentas de usuario. Permite a los usuarios consultar los datos de sus cuentas de usuario. 
+* Consulta de los datos de cuentas de usuario. Permite a los usuarios consultar los datos de sus cuentas de usuario. 
 
-08. Modificación de los datos de cuentas de usuarios. Permite a los usuarios modificar los datos de sus cuentas de usuario.
+* Modificación de los datos de cuentas de usuarios. Permite a los usuarios modificar los datos de sus cuentas de usuario.
 
-09. Borrado de cuentas de usuario. Permite a los usuarios borrar sus cuentas de usuario.
+* Borrado de cuentas de usuario. Permite a los usuarios borrar sus cuentas de usuario.
 
-10. Consulta de los datos de series. Permite a los usuarios consultar los datos de series.
+* Consulta de los datos de series. Permite a los usuarios consultar los datos de series.
 
-11. Modificación de los datos de series. Permite a los usuarios con permisos de administración modificar los datos de series.
+* Modificación de los datos de series. Permite a los usuarios con permisos de administración modificar los datos de series.
 
-12. Borrado de series. Permite a los usuarios con permisos de administración borrar series.
+* Borrado de series. Permite a los usuarios con permisos de administración borrar series.
 
-13. Consulta de los datos de películas o episodios de series. Permite a los usuarios consultar los datos de películas o episodios de series.
+* Consulta de los datos de películas o episodios de series. Permite a los usuarios consultar los datos de películas o episodios de series.
 
-14. Modificación de los datos de películas o episodios de series. Permite a los usuarios con permisos de administración modificar los datos de películas o episodios de series.
+* Modificación de los datos de películas o episodios de series. Permite a los usuarios con permisos de administración modificar los datos de películas o episodios de series.
 
-15. Borrado de películas o episodios de series. Permite a los usuarios con permisos de administración borrar películas o episodios de series.
+* Borrado de películas o episodios de series. Permite a los usuarios con permisos de administración borrar películas o episodios de series.
 
-16. Consulta de películas y series por género. Permite a los usuarios consultar películas o episodios de series de un determinado género.
+* Consulta de películas y series por género. Permite a los usuarios consultar películas o episodios de series de un determinado género.
 
 # Identificación del modelo del proceso de desarrollo a seguir
 
