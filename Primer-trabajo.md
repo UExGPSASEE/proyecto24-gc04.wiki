@@ -11,9 +11,13 @@ Con el fin de cumplir de cara a ambas asignaturas con la condición de contar co
 El equipo de trabajo está conformado por los siguientes integrantes:
 
 * [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738) - alumno de ASEE.
+
 * [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371) - alumno de ASEE y de GPS.
+
 * [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556) - alumno de ASEE y de GPS.
+
 * [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714) - alumno de ASEE y de GPS.
+
 * [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784) - alumno de GPS.
 
 # Definición del producto a desarrollar
@@ -26,7 +30,7 @@ A continuación se definen los casos de uso que conforman la aplicación a desar
 
 01. Creación de cuenta de usuario. Permite a los usuarios crear una cuenta personal para posteriormente poder ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación.
 
-02. Inicio o cierre de la sesión de la cuenta de usuario. Permite a los usuarios iniciar sesión con su cuenta de usuario al ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación o cerrarla para regresar a la pantalla de autenticación.
+02. Inicio o cierre de la sesión de cuentas de usuario. Permite a los usuarios iniciar sesión con su cuenta de usuario al ingresar su correo electrónico y su contraseña en la pantalla de autenticación para acceder al resto de funcionalidades ofrecidas por la aplicación o cerrarla para regresar a la pantalla de autenticación.
 
 03. Creación de series. Permite a los usuarios con permiso de administración añadir nuevas series a la aplicación.
 
@@ -38,25 +42,25 @@ A continuación se definen los casos de uso que conforman la aplicación a desar
 
 ## Casos de uso no estructurales
 
-07. Consulta de los datos del usuario.
+07. Consulta de los datos de cuentas de usuario. Permite a los usuarios consultar los datos de sus cuentas de usuario. 
 
-08. Modificación de los datos del usuarios.
+08. Modificación de los datos de cuentas de usuarios. Permite a los usuarios modificar los datos de sus cuentas de usuario.
 
-09. Borrado del usuario.
+09. Borrado de cuentas de usuario. Permite a los usuarios borrar sus cuentas de usuario.
 
-10. Consulta de los datos de una serie.
+10. Consulta de los datos de series. Permite a los usuarios consultar los datos de series.
 
-11. Modificación de los datos de una serie.
+11. Modificación de los datos de series. Permite a los usuarios con permisos de administración modificar los datos de series.
 
-12. Borrado de una serie.
+12. Borrado de series. Permite a los usuarios con permisos de administración borrar series.
 
-13. Consulta de los datos de una película o un episodio de una serie.
+13. Consulta de los datos de películas o episodios de series. Permite a los usuarios consultar los datos de películas o episodios de series.
 
-14. Modificación de los datos de una película o un episodio de una serie.
+14. Modificación de los datos de películas o episodios de series. Permite a los usuarios con permisos de administración modificar los datos de películas o episodios de series.
 
-15. Borrado de una película o episodio de una serie.
+15. Borrado de películas o episodios de series. Permite a los usuarios con permisos de administración borrar películas o episodios de series.
 
-16. Consulta de películas y series por género.
+16. Consulta de películas y series por género. Permite a los usuarios consultar películas o episodios de series de un determinado género.
 
 # Identificación del modelo del proceso de desarrollo a seguir
 
