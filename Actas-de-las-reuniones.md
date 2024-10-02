@@ -20,3 +20,19 @@
 * Identificar los aspectos de la primera entrega que son independientes a la temática del proyecto.
 * Comenzar la elaboración de la Actividad 1.
 * Conocer la temática y los casos de uso del proyecto en la próxima sesión de prácticas de ASEE.
+
+# Reunión 2
+
+📆 Fecha: 02/10/2024
+
+🗣️ Participantes:
+* Alberto Fernández Palomo
+* José Manuel García Alonso
+* Javier González Béjar
+* Sergio Molano García
+
+💬 Temas de debate:
+* 
+
+💡 Decisiones:
+* 
