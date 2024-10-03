@@ -68,6 +68,14 @@ A continuación se definen los casos de uso que conforman la aplicación a desar
 
 # Identificación del modelo del proceso de desarrollo a seguir
 
+Dada la experiencia previa con el modelo elegido de algunos integrantes del equipo de trabajo que han cursado la asignatura con anterioridad y considerando la ventaja de poder concentrar esfuerzos en la planificación de la aplicación al inicio del curso cuando la carga de trabajo en otras asignaturas aún no es elevada, se ha decidido optar por el Proceso Unificado (UP, por sus siglas en inglés) como modelo de proceso de desarrollo a seguir. Esto permitirá una mayor dedicación en los siguientes trabajos de ASEE y GPS y en el desarrollo de la aplicación posteriormente.
+
+UP se caracteriza por su enfoque en ciclos iterativos e incrementales, distribuidos a lo largo de 4 fases: Inicio, Elaboración, Construcción y Transición. En cada iteración se busca aumentar el producto a través de la implementación progresiva de mejoras y nuevas funcionalidades.
+
+Además, está estructurado en torno a casos de uso, que dirigen la carga de trabajo en cada iteración. Estas iteraciones siguen un proceso basado en 5 disciplinas principales: Requisitos, Análisis y Diseño, Implementación, Pruebas e Integración, y Despliegue.
+
+Por último, este enfoque también prioriza la evolución iterativa de la arquitectura del sistema, permitiendo que esta se desarrolle y se ajuste conforme se avanza en el proyecto y se agregan nuevas funcionalidades.
+
 # Definición del proceso de desarrollo
 
 # Cálculo del esfuerzo del equipo
