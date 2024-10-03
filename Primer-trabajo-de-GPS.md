@@ -20,13 +20,11 @@ Con el fin de cumplir con la condición de ambas asignaturas de contar con 3 int
 
 # Definición de la aplicación a desarrollar
 
-En ASEE, se ha indicado que la aplicación a desarrollar debe estar relacionada con Netflix, servicio de streaming estadounidense que ofrece una amplia variedad de series, películas, títulos de anime, documentales y otros contenidos premiados en miles de dispositivos conectados a internet. Aunque, si bien la temática de la aplicación está determinada, corresponde a los equipos de trabajo definir las funcionalidades ofrecidas por su aplicación.
+En ASEE, se ha indicado que la aplicación a desarrollar debe estar relacionada con Netflix, servicio de streaming estadounidense que ofrece una amplia variedad de series, películas, títulos de anime, documentales y otros contenidos premiados en miles de dispositivos conectados a internet. Además, esta debe contar con un componente encargado de la gestión de los usuarios, otro encargado de la gestión de los contenidos ofrecidos (películas, episodios de serie y series), otro encargado del algoritmo de recomendaciones personalizadas al usuario (películas y series destacadas de sus géneros favoritos) y otro encargado de la interfaz de usuario.
 
-Conocedores de que en GPS se nos pide planificar un proyecto que conste de 16 casos de uso y de las funcionalidades principales ofrecidas en Netflix, se ha decidido desarrollar una aplicación que permita a sus usuarios crearse una cuenta vinculada a su correo electrónico con la que iniciar sesión para así poder buscar películas, series o episodios de serie, para consultar información acerca de estas, o conocer las películas y series más destacadas de un determinado género. Además, el usuario podrá indicar sus 3 géneros favoritos para obtener recomendaciones personalizadas de películas o series que pueden ser de su interés.
+Si bien la temática de la aplicación está determinada, corresponde a los equipos de trabajo definir las funcionalidades ofrecidas por su aplicación. Conocedores de que en GPS se pide planificar un proyecto que conste de 16 casos de uso y de las funcionalidades principales ofrecidas en Netflix, se ha decidido desarrollar una aplicación que permita a sus usuarios crearse una cuenta vinculada a su correo electrónico con la que iniciar sesión para así poder buscar películas, series o episodios de serie, para consultar información acerca de estas, o conocer las películas y series más destacadas de un determinado género. Además, el usuario podrá indicar sus 3 géneros favoritos para obtener recomendaciones personalizadas de películas o series que pueden ser de su interés.
 
 Por otro lado, existirán perfiles de usuario con permisos de administración que tendrán la posibilidad de añadir o eliminar películas, series o episodios de serie y de modificar la información asociada a estos si lo estiman oportuno.
-
-// Tema API
 
 # Definición de los casos de uso
 
