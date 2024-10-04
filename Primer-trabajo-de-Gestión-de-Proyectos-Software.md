@@ -94,12 +94,12 @@ Cabe destacar que, en la planificación de las iteraciones, más de un rol puede
 
 # Cálculo del esfuerzo del equipo
 
-# Priorización de los requisitos
+# Priorización de los casos de uso
 
-# Estimación de los requisitos
+# Estimación de los casos de uso
 
-# Estimación del proyecto
+# Estimación de la aplicación
 
 # Definición de la planificación
 
-# Cálculo del coste del proyecto
+# Cálculo del coste de la aplicación
