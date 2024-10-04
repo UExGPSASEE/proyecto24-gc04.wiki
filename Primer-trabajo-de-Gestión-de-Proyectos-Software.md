@@ -8,15 +8,15 @@ El objetivo de la empresa es el de cumplir con las tareas indicadas en ambas asi
 
 Con el fin de cumplir con la condición de ambas asignaturas de contar con 3 integrantes que cursen ambas asignaturas y un integrante que curse únicamente su asignatura, el equipo de trabajo está conformado por 3 integrantes que cursan ambas asignaturas, un integrante que cursa exclusivamente Arquitectura Software para Entornos Empresariales y otro integrante que cursa exclusivamente Gestión de Proyectos Software:
 
-* [Jorge Carmona Leo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135738) - alumno de Arquitectura Software para Entornos Empresariales.
+* Jorge Carmona Leo - alumno de Arquitectura Software para Entornos Empresariales.
 
-* [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371) - alumno de Arquitectura Software para Entornos Empresariales y de Gestión de Proyectos Software.
+* Alberto Fernández Palomo - alumno de Arquitectura Software para Entornos Empresariales y de Gestión de Proyectos Software.
 
-* [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556) - alumno de Arquitectura Software para Entornos Empresariales y de Gestión de Proyectos Software.
+* Javier González Béjar - alumno de Arquitectura Software para Entornos Empresariales y de Gestión de Proyectos Software.
 
-* [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714) - alumno de Arquitectura Software para Entornos Empresariales y de Gestión de Proyectos Software.
+* Sergio Molano García - alumno de Arquitectura Software para Entornos Empresariales y de Gestión de Proyectos Software.
 
-* [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784) - alumno de Gestión de Proyectos Software.
+* Hugo Peña Cantonero - alumno de Gestión de Proyectos Software.
 
 # Definición de la aplicación a desarrollar
 
@@ -80,13 +80,13 @@ Por último, este enfoque también prioriza la evolución iterativa de la arquit
 
 Tras estudiar la disponibilidad de cada uno de los integrantes del equipo de trabajo, se ha realizado la siguiente distribución de los roles dentro del marco del Proceso Unificado:
 
-* [Sergio Molano García](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=135714) asumirá el rol de Jefe de Proyecto, con una disponibilidad del 50% y un coste estimado de 50€ por hora.
+* Sergio Molano García asumirá el rol de Jefe de Proyecto, con una disponibilidad del 50% y un coste estimado de 50€ por hora.
 
-* [Hugo Peña Cantonero](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=136784) asumirá el rol de Arquitecto Software, con una disponibilidad del 70% y un coste estimado de 35€ por hora.
+* Hugo Peña Cantonero asumirá el rol de Arquitecto Software, con una disponibilidad del 70% y un coste estimado de 35€ por hora.
 
-* [Javier González Béjar](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=120556) asumirá el rol de Desarrollador Senior, con una disponibilidad del 100% y un coste estimado de 29€ por hora.
+* Javier González Béjar asumirá el rol de Desarrollador Senior, con una disponibilidad del 100% y un coste estimado de 29€ por hora.
 
-* [Alberto Fernández Palomo](https://campusvirtual.unex.es/zonauex/avuex/user/view.php?id=140371) asumirá el rol de Desarrollador Junior, con una disponibilidad del 50% y un coste estimado de 22€ por hora.
+* Alberto Fernández Palomo asumirá el rol de Desarrollador Junior, con una disponibilidad del 50% y un coste estimado de 22€ por hora.
 
 En cuanto al desarrollo de los casos de uso, se ha adoptado el supuesto de que todos presentan un nivel de complejidad equivalente, por lo que el tiempo asignado a cada uno es el mismo. El proyecto se desarrollará a lo largo de 7 semanas, lo que implica 7 iteraciones de una semana de duración cada una.
 
