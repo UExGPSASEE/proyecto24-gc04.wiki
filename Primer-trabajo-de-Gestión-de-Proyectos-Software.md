@@ -304,10 +304,54 @@ Una de las vistas de ProjectLibre más útiles para el seguimiento del proyecto 
 
 ![image](https://github.com/user-attachments/assets/8e3cb9b8-bc14-4a09-a0d6-ec58a3f04f07)
 
-<!--
-
 # Cálculo del coste de la aplicación
+
+Para determinar el coste total de desarrollo de la aplicación, se ha elaborado un informe detallado de la planificación del proyecto. En dicho informe se especifican las fechas de inicio y finalización del proyecto, con una duración total de 49 días, lo que corresponde a 7 semanas de trabajo. Además, se ha calculado el tiempo total empleado en el proyecto, estimándose en 2.537,42 horas.
+
+El coste total del proyecto asciende a 120.189,12€, teniendo en cuenta las tarifas horarias de los diferentes miembros del equipo y el tiempo dedicado por cada uno de ellos.
 
 ![image](https://github.com/user-attachments/assets/6c5ebc6e-9fd2-4162-aa83-7b3ed8779acd)
 
--->
+## Desglose del coste por participante
+
+A continuación, se ofrece un análisis detallado del coste total acumulado por cada uno de los roles participantes en el proyecto. Este desglose permite una visión más precisa de la contribución económica de cada miembro en función de sus tarifas horarias y el tiempo invertido en las diferentes disciplinas.
+
+![image](https://github.com/user-attachments/assets/6e43a5fd-34f4-4862-acad-ef43859d91b0)
+
+### Desglose del coste por Alberto Fernández Palomo
+
+* Coste por hora: 22€/hora.
+
+* Coste total: 4.395,16€.
+
+![image](https://github.com/user-attachments/assets/a2349a47-dbe5-4b90-bd46-b7238ee03b3e)
+
+### Desglose del coste por Javier González Béjar
+
+* Coste por hora: 29€/hora.
+
+* Coste total: 15.507,46€.
+
+![image](https://github.com/user-attachments/assets/166bd29a-46b4-4ccd-b035-1edf7346f3a7)
+
+### Desglose del coste por Sergio Molano García
+
+* Coste por hora: 50€/hora.
+
+* Coste total: 90.120,00€.
+
+![image](https://github.com/user-attachments/assets/b3e7e2e0-1811-4a6f-ad35-c79ed1fdf85a)
+
+### Desglose del coste por Hugo Peña Cantonero
+
+* Coste por hora: 35€/hora.
+
+* Coste total: 10.167,50€.
+
+![image](https://github.com/user-attachments/assets/fbaa8a48-f7b7-47b4-8b93-3339fc9effe3)
+
+## Gráfico del coste total acumulativo
+
+Para facilitar la comprensión del coste total del proyecto, a continuación se presenta un gráfico acumulativo que refleja cómo se ha distribuido el coste a lo largo del desarrollo. En este gráfico, se observa la evolución del gasto total conforme avanzan las iteraciones y se completan las tareas asignadas a cada uno de los participantes.
+
+![image](https://github.com/user-attachments/assets/f7f6071b-7146-4831-bc3d-9c8a3a7b77e5)
