@@ -188,6 +188,6 @@ Para calcular el esfuerzo de cada rol, se ha estimado el tiempo disponible que c
 
 Este cálculo proporciona una estimación clara del esfuerzo de cada miembro del equipo a lo largo del desarrollo del proyecto, asegurando una planificación realista y alineada con la metodología del Proceso Unificado.
 
-# Definición de la planificación
+<!-- # Definición de la planificación -->
 
-# Cálculo del coste de la aplicación
+<!-- # Cálculo del coste de la aplicación -->
