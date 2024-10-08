@@ -188,6 +188,126 @@ Para calcular el esfuerzo de cada rol, se ha estimado el tiempo disponible que c
 
 Este cálculo proporciona una estimación clara del esfuerzo de cada miembro del equipo a lo largo del desarrollo del proyecto, asegurando una planificación realista y alineada con la metodología del Proceso Unificado.
 
-<!-- # Definición de la planificación -->
+# Definición de la planificación
 
-<!-- # Cálculo del coste de la aplicación -->
+Para asegurar una correcta distribución del trabajo y cumplimiento de los plazos del proyecto, se ha elaborado una planificación inicial en la que se distribuyen los distintos casos de uso a lo largo de las 7 iteraciones disponibles. Esta planificación ha sido elaborada y gestionada a través de una hoja Excel.
+
+## Distribución de los casos de uso
+
+En la representación de la planificación, se ha seguido el siguiente esquema:
+
+* Eje X: Las 7 iteraciones del proyecto.
+
+* Eje Y: Los casos de uso, donde se resaltan en rojo aquellos que son considerados estructurales, ya que tienen un impacto más significativo en la arquitectura o en el comportamiento global de la aplicación.
+
+* Colores por disciplina: Las disciplinas que se trabajan en cada iteración para los distintos casos de uso se distinguen por colores, lo que permite identificar de manera visual rápida cuál es el miembro del equipo encargado de cada una de ellas.
+
+A continuación, se muestra una imagen representativa de la distribución descrita:
+
+![image](https://github.com/user-attachments/assets/63c10e57-fc0e-47ec-a53f-243398c01c9c)
+
+## Participación y esfuerzo por rol
+
+El siguiente paso en la planificación consiste en analizar y detallar el esfuerzo y la participación de cada miembro del equipo a lo largo de las iteraciones. Para ello, se ha generado un conjunto de tablas y gráficas que ilustran el tiempo y las disciplinas en las que cada rol ha intervenido, así como la carga de trabajo a lo largo de las iteraciones.
+
+### Participación y esfuerzo del Jefe de Proyecto
+
+![image](https://github.com/user-attachments/assets/15addfba-e361-45c3-bca4-e157a7d05e2f)
+
+La participación del Jefe de Proyecto se concentra principalmente en las primeras iteraciones, durante las cuales se enfoca en el análisis de requisitos, tal y como lo establece el Proceso Unificado. No obstante, para equilibrar la carga y cumplir con los plazos, este rol también ha colaborado en tareas de Análisis y Diseño en las iteraciones intermedias.
+
+En la siguiente gráfica de esfuerzo se muestra claramente esta distribución de su tiempo a lo largo de las 7 iteraciones:
+
+![image](https://github.com/user-attachments/assets/075d40bb-2265-45d1-bdc5-b0fcfa92bfdd)
+
+En resumen, el Jefe de Proyecto ha destinado un total de 44 horas a tareas específicas de casos de uso, y ha reservado 61 horas adicionales para otras actividades.
+
+### Participación y esfuerzo del Arquitecto Software
+
+![image](https://github.com/user-attachments/assets/c64a8a7b-f9b5-4daa-8478-d3f9ae6b75c6)
+
+La participación del Arquitecto Software se concentra principalmente en las primeras cinco iteraciones, ya que su labor se centra en las fases de análisis y diseño. A medida que se acercan las últimas dos iteraciones, el tiempo dedicado disminuye considerablemente, dado que este rol no es el principal responsable de las disciplinas de implementación o despliegue.
+
+No obstante, se ha considerado que el Arquitecto Software dedicará un pequeño porcentaje de su tiempo disponible a colaborar en tareas de tests e integración durante las últimas fases del proyecto.
+
+A continuación, se presenta una gráfica que ilustra la carga de trabajo del Arquitecto Software a lo largo de las iteraciones:
+
+![image](https://github.com/user-attachments/assets/79cdd94e-5b49-4cb4-8130-1c624a9bb238)
+
+En resumen, el Arquitecto Software ha empleado 121 horas en tareas propias de su rol, y ha reservado 26 horas para otras actividades adicionales.
+
+### Participación y esfuerzo del Desarrollador Senior
+
+![image](https://github.com/user-attachments/assets/3f15a40b-4844-4182-9b42-a3dba15f25cc)
+
+El Desarrollador Senior tiene una participación similar a la del Arquitecto Software en las fases iniciales, con un enfoque principal en la implementación. Sin embargo, su presencia se extiende significativamente hasta la fase de Transición, ya que es responsable del despliegue y de tareas críticas de integración en las últimas iteraciones.
+
+La siguiente gráfica muestra el esfuerzo dedicado por el Desarrollador Senior a lo largo de las 7 iteraciones:
+
+![image](https://github.com/user-attachments/assets/10bc8016-e6b5-4ab0-9b68-37f5f2d88a52)
+
+Finalmente, el Desarrollador Senior ha dedicado 198,11 horas a sus tareas específicas y ha reservado 12 horas para otras actividades del proyecto.
+
+### Participación y esfuerzo del Desarrollador Junior
+
+![image](https://github.com/user-attachments/assets/f38997ad-d28a-4d48-98c4-6ee19e141dcd)
+
+El Desarrollador Junior participa activamente en todas las iteraciones, excepto en las dos primeras, ya que la disciplina en la que comienza a involucrarse —principalmente implementación— no comienza hasta la tercera iteración. A medida que avanza el proyecto, su participación aumenta, especialmente en la implementación y test, donde juega un papel de apoyo en las tareas más técnicas.
+
+La siguiente gráfica refleja su carga de trabajo a lo largo de las iteraciones:
+
+![image](https://github.com/user-attachments/assets/ac05677e-1056-4d98-817f-babfa9224617)
+
+En total, el Desarrollador Junior ha dedicado 105 horas a sus responsabilidades dentro del proyecto.
+
+***
+
+Para llevar a cabo una planificación detallada y adecuada del proyecto, se ha hecho uso de la herramienta ProjectLibre. Esta herramienta de código abierto permite gestionar proyectos de forma colaborativa, facilitando la asignación de tareas, el control del progreso y la distribución de recursos de manera eficiente. Aunque existen alternativas comerciales como Microsoft Project, ProjectLibre se ha elegido por su capacidad para ofrecer funcionalidades similares, como la creación de diagramas de Gantt, la gestión de dependencias y la asignación de recursos.
+
+## Planificación por iteraciones
+
+El proyecto se ha estructurado en torno a 7 iteraciones, siguiendo un enfoque iterativo e incremental. En primer lugar, se ha definido la tarea principal denominada "Netflix application", que actúa como contenedor para las diferentes actividades planificadas en cada una de las iteraciones. ProjectLibre maneja tiempos y duraciones con precisión, aunque, como ocurre con la mayoría de herramientas de gestión de proyectos, algunas cifras pueden redondearse a dos decimales, lo que puede causar ligeras diferencias en la duración total estimada.
+
+![image](https://github.com/user-attachments/assets/7c89c271-8699-4b40-913e-61da5ee41547)
+
+Cada iteración incluye las tareas asignadas, organizadas en dos grandes grupos principales:
+
+* Management disciplines: Este grupo incluye las tareas relacionadas con el Modelado de Negocio, que se dividen en las siguientes categorías: Project Management, Environment y Configuration & Change Management. Aquí se contempla la participación de roles clave como el Jefe de Proyecto, que ha dedicado una parte de su tiempo a tareas de gestión y soporte, y el Arquitecto Software, quien también participa en actividades relacionadas con la configuración y gestión de cambios.
+
+* Use case disciplines: Este grupo abarca las disciplinas correspondientes a cada caso de uso dentro de las iteraciones. Por ejemplo, en la Iteración 1, se han abordado las disciplinas de Requisitos y Análisis & Diseño para los casos de uso CU01 a CU06, siguiendo la planificación inicial.
+
+![image](https://github.com/user-attachments/assets/9b7aa860-3690-4e08-aea6-b9ba433e16d3)
+
+El proyecto se ha dividido en cuatro fases clave, con objetivos específicos en cada una antes de avanzar a la siguiente fase. Estas fases se han planificado de la siguiente manera:
+
+* Inicio: Esta fase consta de una única iteración (Iteración 1), donde se define el alcance del proyecto y se realiza el análisis de requisitos para los casos de uso estructurales (CU01 - CU13). Durante esta iteración, también se completa el Análisis y Diseño (A&D) de los primeros cinco casos de uso (CU01 - CU05).
+
+* Elaboración: Esta fase comprende dos iteraciones (Iteración 2 y 3), enfocadas en la implementación de los casos de uso estructurales (CU01 - CU07). Durante esta fase, se completa el análisis y diseño de los casos de uso restantes (CU06 - CU13).
+
+* Construcción: A lo largo de dos iteraciones adicionales (Iteración 4 y 5), se continúa con la implementación de los casos de uso restantes (CU08 - CU13) y se inician los test e integración de los primeros seis casos de uso.
+
+* Transición: Durante las últimas dos iteraciones (Iteración 6 y 7), se finalizan las tareas de test e integración, y se despliegan los casos de uso completados.
+
+## Planificación por casos de uso
+
+Además de la planificación basada en iteraciones, se ha llevado a cabo una Planificación por Casos de Uso. En este caso, las tareas se organizan en función de cada caso de uso específico, manteniendo la misma distribución de horas, pero con un enfoque que permite un seguimiento más detallado del progreso en cada uno de los casos de uso del proyecto.
+
+En esta planificación, las tareas de Modelado de Negocio se agrupan en el apartado de Management, mientras que el resto de disciplinas específicas de los casos de uso, como Requisitos, Análisis y Diseño, Implementación, Test e Integración, y Despliegue, se organizan de forma independiente para cada caso de uso. Este enfoque facilita un control más granular de las actividades asociadas a cada caso de uso.
+
+![image](https://github.com/user-attachments/assets/677d9b14-6e75-4f1d-ac36-1b2e1c30f6af)
+
+## Diagramas de Gantt
+
+Una de las vistas de ProjectLibre más útiles para el seguimiento del proyecto es el Diagrama de Gantt. Este diagrama permite visualizar de manera clara todas las tareas programadas a lo largo del proyecto, incluyendo sus duraciones, recursos asignados y dependencias entre tareas.
+
+![image](https://github.com/user-attachments/assets/995a3bb9-5a41-4193-b579-2eb92fc09e66)
+
+![image](https://github.com/user-attachments/assets/8e3cb9b8-bc14-4a09-a0d6-ec58a3f04f07)
+
+<!--
+
+# Cálculo del coste de la aplicación
+
+![image](https://github.com/user-attachments/assets/6c5ebc6e-9fd2-4162-aa83-7b3ed8779acd)
+
+-->
