@@ -46,3 +46,25 @@
 * Continuar con la elaboración del primer trabajo de Gestión de Proyectos Software para tenerlo listo el día 8 de octubre.
 * Probar ProjectLibre para realizar la planificación.
 * Preguntar a José Javier Berrocal Olmeda acerca de los detalles obligatorios a especificar en la planificación.
+
+# Reunión 3
+
+📆 Fecha: 09/10/2024
+
+🗣️ Participantes:
+* José Javier Berrocal Olmeda
+* Alberto Fernández Palomo
+* Javier González Béjar
+* Sergio Molano García
+
+💬 Temas de debate:
+* Planteamiento de Hugo Peña Cantonero a su empresa de prácticas de la posibilidad de asistir a las sesiones de laboratorio de los lunes a las 15:30.
+* Repaso y explicación del primer trabajo de Gestión de Proyectos Software.
+* Posibilidad de añadir el apartado Priorización de los casos de uso en la documentación del primer trabajo de Gestión de Proyectos Software.
+* Dudas acerca de cómo eliminar una organización de trabajo en Jira creada por error.
+
+💡 Decisiones:
+* Comunicar a José Javier Berrocal Olmeda cuanto antes si la respuesta de la empresa de prácticas de Hugo Peña Cantonero es positiva para empezar a asistir a las sesiones de laboratorio de los lunes a las 15:30.
+* Añadir el apartado Priorización de los casos de uso en la documentación del primer trabajo de Gestión de Proyectos Software.
+* Continuar con la elaboración del segundo trabajo de Gestión de Proyectos Software para tenerlo listo el día 22 de octubre.
+* Obviar la existencia de la organización de trabajo en Jira creada por error hasta que se elimine automáticamente por desuso.
