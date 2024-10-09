@@ -70,7 +70,7 @@ A continuación se definen los casos de uso que conforman la aplicación a desar
 
 15. Borrado de películas o episodios de series: Permite a los usuarios con permisos de administración eliminar películas o episodios de series.
 
-16. Consulta por género: Permite a los usuarios consultar películas o episodios de series de un determinado género.
+16. Consulta de contenidos por género: Permite a los usuarios consultar películas o episodios de series de un determinado género.
 
 # Identificación del modelo del proceso de desarrollo a seguir
 
@@ -154,7 +154,11 @@ Aplicando estos porcentajes al tiempo dedicado a cada caso de uso, se obtiene la
 
 * Despliegue: 2,71 horas (10% de 27,11).
 
-<!-- # Priorización de los casos de uso -->
+# Priorización de los casos de uso
+
+A continuación se presenta una aproximación del diagrama de red de los casos de uso de la aplicación. En este diagrama de red se muestra para cada caso de uso, su duración, un inicio temprano, un final temprano y un tiempo máximo disponible.
+
+![image](https://github.com/user-attachments/assets/6bb80f2f-d989-423a-89a8-2dd7b96d3dc0)
 
 # Cálculo del esfuerzo del equipo
 
@@ -198,7 +202,7 @@ En la representación de la planificación, se ha seguido el siguiente esquema:
 
 * Eje X: Las 7 iteraciones del proyecto.
 
-* Eje Y: Los casos de uso, donde se resaltan en rojo aquellos que son considerados estructurales, ya que tienen un impacto más significativo en la arquitectura o en el comportamiento global de la aplicación.
+* Eje Y: Los casos de uso, donde se resaltan en blanco aquellos que son considerados estructurales, ya que tienen un impacto más significativo en la arquitectura o en el comportamiento global de la aplicación.
 
 * Colores por disciplina: Las disciplinas que se trabajan en cada iteración para los distintos casos de uso se distinguen por colores, lo que permite identificar de manera visual rápida cuál es el miembro del equipo encargado de cada una de ellas.
 
