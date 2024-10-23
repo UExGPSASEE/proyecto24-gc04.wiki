@@ -66,5 +66,25 @@
 💡 Decisiones:
 * Comunicar a José Javier Berrocal Olmeda cuanto antes si la respuesta de la empresa de prácticas de Hugo Peña Cantonero es positiva para empezar a asistir a las sesiones de laboratorio de los lunes a las 15:30.
 * Añadir el apartado Priorización de los casos de uso en la documentación del primer trabajo de Gestión de Proyectos Software.
-* Continuar con la elaboración del segundo trabajo de Gestión de Proyectos Software para tenerlo listo el día 22 de octubre.
+* Continuar con la elaboración del segundo trabajo de Gestión de Proyectos Software para tenerlo listo el día 25 de octubre.
 * Obviar la existencia de la organización de trabajo en Jira creada por error hasta que se elimine automáticamente por desuso.
+
+# Reunión 4
+
+📆 Fecha: 21/10/2024
+
+🗣️ Participantes:
+* Alberto Fernández Palomo
+* José Manuel García Alonso
+* Javier González Béjar
+* Hugo Peña Cantonero
+
+💬 Temas de debate:
+* Asistencia a las sesiones de laboratorio de los lunes a las 15:30 a partir de ahora gracias a que la empresa de prácticas de Hugo Peña Cantonero le permite asistir a estas.
+* Ausencia de Sergio Molano García por indisposición.
+* Realización de la creación de los sprints de Jira correspondientes a las iteraciones del proyecto.
+* Realización de la creación de las tareas épicas de Jira correspondientes a los casos de uso del proyecto.
+* Expectativas positivas con respecto a la realización del segundo trabajo de Gestión de Proyectos Software dada la buena calificación obtenida con anterioridad por los alumnos que cursaron la asignatura el curso pasado.
+
+💡 Decisiones:
+* Continuar con la elaboración del segundo trabajo de Gestión de Proyectos Software para tenerlo listo el día 25 de octubre.
