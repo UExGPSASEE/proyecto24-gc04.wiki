@@ -3,9 +3,9 @@
 📆 Fecha: 25/09/2024
 
 🗣️ Participantes:
-* José Javier Berrocal Olmeda
-* Alberto Fernández Palomo
-* Javier González Béjar
+* Berrocal Olmeda, José Javier
+* Fernández Palomo, Alberto
+* González Béjar, Javier
 
 💬 Temas de debate:
 * Ausencia de Sergio Molano García por indisposición.
@@ -26,10 +26,10 @@
 📆 Fecha: 02/10/2024
 
 🗣️ Participantes:
-* Alberto Fernández Palomo
-* José Manuel García Alonso
-* Javier González Béjar
-* Sergio Molano García
+* Fernández Palomo, Alberto
+* García Alonso, José Manuel
+* González Béjar, Javier
+* Molano García, Sergio
 
 💬 Temas de debate:
 * Conocimiento de la temática de la aplicación al haber tenido lugar el comienzo de las sesiones prácticas de Arquitectura Software para Entornos Empresariales.
@@ -52,10 +52,10 @@
 📆 Fecha: 09/10/2024
 
 🗣️ Participantes:
-* José Javier Berrocal Olmeda
-* Alberto Fernández Palomo
-* Javier González Béjar
-* Sergio Molano García
+* Berrocal Olmeda, José Javier
+* Fernández Palomo, Alberto
+* González Béjar, Javier
+* Molano García, Sergio
 
 💬 Temas de debate:
 * Planteamiento de Hugo Peña Cantonero a su empresa de prácticas de la posibilidad de asistir a las sesiones de laboratorio de los lunes a las 15:30.
@@ -74,10 +74,10 @@
 📆 Fecha: 21/10/2024
 
 🗣️ Participantes:
-* Alberto Fernández Palomo
-* José Manuel García Alonso
-* Javier González Béjar
-* Hugo Peña Cantonero
+* Fernández Palomo, Alberto
+* García Alonso, José Manuel
+* González Béjar, Javier
+* Peña Cantonero, Hugo
 
 💬 Temas de debate:
 * Asistencia a las sesiones de laboratorio de los lunes a las 15:30 a partir de ahora gracias a que la empresa de prácticas de Hugo Peña Cantonero le permite asistir a estas.
