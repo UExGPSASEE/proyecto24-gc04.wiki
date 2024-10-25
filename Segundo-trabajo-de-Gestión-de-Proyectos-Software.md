@@ -1,6 +1,6 @@
 # Configuración inicial
 
-Una vez seguidas las pautas indicadas en la sesión de prácticas de la asignatura correspondiente a la creación de la organización en Jira por Alberto Fernández Palomo se creó una tarea épica por cada caso de uso de la aplicación y un sprint por cada una de las iteraciones.
+Una vez seguidas las pautas indicadas en la sesión de prácticas de la asignatura correspondiente a la creación de [la organización en Jira](https://gc04-gps2024.atlassian.net/jira/software/projects/GC04/boards/1) por Alberto Fernández Palomo se creó una tarea épica por cada caso de uso de la aplicación y un sprint por cada una de las iteraciones.
 
 ![image](https://github.com/user-attachments/assets/e5273acf-d98a-49c7-99ec-bd895b6c34f0)
 
@@ -1465,3 +1465,11 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
 ![image](https://github.com/user-attachments/assets/9621eaab-4234-4a60-876e-3123e8b39033)
+
+# Conclusiones
+
+El uso de Jira en la planificación y gestión de este proyecto ha permitido estructurar las tareas de manera ordenada y optimizar la asignación de trabajo, destacando su capacidad para facilitar el trabajo simultáneo de varios miembros del equipo. Aunque ProjectLibre ya ofrecía una buena base, Jira ha demostrado ser más efectivo en la creación de un entorno colaborativo donde cada integrante puede enfocarse en sus responsabilidades mientras sigue el avance del proyecto de manera integrada.
+
+La funcionalidad de Jira para identificar y gestionar dependencias entre tareas ha sido clave para mantener un flujo de trabajo sin interrupciones. Esto ha resaltado la ventaja de contar con herramientas que permiten una planificación ágil y adaptable, mejorando la visibilidad y el seguimiento de cada fase del desarrollo.
+
+En resumen, esta experiencia ha reafirmado la utilidad de plataformas colaborativas como Jira, que potencian la organización y promueven la eficiencia operativa en proyectos de alta complejidad.
