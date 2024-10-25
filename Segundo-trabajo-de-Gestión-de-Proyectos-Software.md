@@ -1,6 +1,6 @@
 # Configuración inicial
 
-Una vez seguidas las pautas indicadas en la sesión de prácticas de la asignatura correspondiente a la creación de [la organización en Jira](https://gc04-gps2024.atlassian.net/jira/software/projects/GC04/boards/1) por Alberto Fernández Palomo se creó una tarea épica por cada caso de uso de la aplicación y un sprint por cada una de las iteraciones.
+Una vez seguidas las pautas indicadas en la sesión de prácticas de la asignatura correspondiente a la creación de la organización en Jira por Alberto Fernández Palomo se creó una tarea épica por cada caso de uso de la aplicación y un sprint por cada una de las iteraciones.
 
 ![image](https://github.com/user-attachments/assets/e5273acf-d98a-49c7-99ec-bd895b6c34f0)
 
