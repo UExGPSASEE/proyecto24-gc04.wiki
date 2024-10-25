@@ -772,7 +772,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/9e53ca50-f863-4a94-980b-0d72d274a62b)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -784,7 +784,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/47560531-5a0b-435d-8a15-b6958b4b9fde)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -796,7 +796,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/3b645f93-dbac-4e81-8b00-05a51acb349c)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -808,7 +808,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/426a12a1-ef09-42a7-b59a-1f2af8c52c2a)
 
 ### Tarea correspondiente a la fase de test
 
@@ -820,7 +820,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/743c1173-d56e-4666-8dc5-ed402fe6fa31)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -832,7 +832,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/ebcb684a-a176-4c07-9b9b-e57c624ada64)
 
 ## Caso de uso 10
 
@@ -862,7 +862,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/4cf4d097-e7fa-445d-a364-c6db9ac41b86)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -874,7 +874,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/9f8ce91d-d8e8-4680-b115-078e86e374ba)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -886,7 +886,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/36bfacf2-8d9f-4b92-ad4d-df32d58863b4)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -898,7 +898,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/f45d66d3-50d8-490e-8f37-5e03fa7b99a6)
 
 ### Tarea correspondiente a la fase de test
 
@@ -910,7 +910,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/2821622f-f7a7-41a1-b38b-ac933eb85150)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -922,7 +922,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/2a3382cc-a5f2-48e3-85fe-d1c8e636cbe9)
 
 ## Caso de uso 11
 
@@ -952,7 +952,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/ebf34487-66f5-4219-8d76-c57290bdd35c)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -964,7 +964,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/7fe9600c-78ff-4972-996b-ece8241d3682)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -976,7 +976,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/841a8afc-a569-4f9b-9e72-088552d1802a)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -988,7 +988,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/11da735e-5eb5-4072-8548-98ec09ab4899)
 
 ### Tarea correspondiente a la fase de test
 
@@ -1000,7 +1000,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/583a6245-44ca-406a-a7d4-a130d9fb54a7)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -1012,7 +1012,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/f5c2c749-cfc0-4f69-b320-0b964a3eb8ff)
 
 ## Caso de uso 12
 
@@ -1042,7 +1042,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/46163c48-4309-4d2e-9bb3-cb3a042f7822)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -1054,7 +1054,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/b044285f-e3c4-4a09-a5f2-45f3a2d6d3cf)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -1066,7 +1066,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/050fb7de-b613-4f1e-bcbd-ebe10dbee7dd)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -1078,7 +1078,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/3a956661-89cc-4ad8-bd3f-49dd56b945d8)
 
 ### Tarea correspondiente a la fase de test
 
@@ -1090,7 +1090,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/771bda72-4ae0-48c3-866a-13a3c9bff4f5)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -1102,7 +1102,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/42a13b05-bd14-426e-9566-9857a08e31dd)
 
 # Proceso seguido en los casos de uso con Alberto Fernández Palomo como informador
 
