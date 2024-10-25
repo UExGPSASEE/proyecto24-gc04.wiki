@@ -18,11 +18,9 @@ Tras definir las tareas épicas y los sprints, el equipo de trabajo decidió de 
 
 4. El Desarrollador Junior, Alberto Fernández Palomo, asumió ser el informador de los casos de uso 13, 14, 15 y 16.
 
-# Proceso seguido
+# Proceso seguido en los casos de uso con Sergio Molano García como informador
 
-## Casos de uso con Sergio Molano García como informador
-
-### Caso de uso 1
+## Caso de uso 1
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso estructural, se estableció su prioridad como máxima.
 
@@ -40,7 +38,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/89566882-1b83-4ea9-9053-aaece29bd55c)
 
-### Caso de uso 2
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/c9f618ab-e55e-4b29-a93c-456227fdafb2)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/124df656-dd02-405f-8bc2-c30e8d4ed8e9)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/8dee22e9-38b1-4e5f-9f37-63fb52fd462e)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/9bf19bbc-cf00-4101-9967-b73e35c75d2d)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/a8b84cd4-a843-45bd-a964-1382a8918011)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/88e44609-8427-4bfd-b250-17099045f14d)
+
+## Caso de uso 2
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso estructural, se estableció su prioridad como máxima.
 
@@ -58,7 +128,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/9bee756b-52c0-4b62-b716-8c2f088b3bca)
 
-### Caso de uso 3
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/4491866a-d401-4328-80f9-47e2ef9617ff)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/83c9b9c0-bf88-4162-b1ac-a687a4302a91)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/325a1909-f40f-4d37-b2e2-7103ae14a0dc)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/2a033598-b3ca-453d-8c09-59095079804f)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/75cf783f-fc6f-4553-bd4d-1c3a148f71ae)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/4dd82c10-3334-4075-8d5d-e50c1f22416d)
+
+## Caso de uso 3
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso estructural, se estableció su prioridad como máxima.
 
@@ -76,7 +218,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/3b1ef3ef-a186-4875-8447-e90121d66f5e)
 
-### Caso de uso 4
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/bfd46cc6-c072-46c7-aba9-487d4eb875c4)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/410257ca-3376-406a-8279-f1420e850ef0)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/c2d6a263-b796-45c6-bf4e-cc2db67c3f76)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/1030aee4-1d14-4562-911c-c195bdfca504)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/f4a64a26-cdc1-4e63-9481-2ba7ca560769)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/3d36bafd-ddf0-496f-b5e6-6d906df271e9)
+
+## Caso de uso 4
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso estructural, se estableció su prioridad como máxima.
 
@@ -94,9 +308,81 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/ee041b67-a042-4379-83b2-d42800245180)
 
-## Casos de uso con Hugo Peña Cantonero como informador
+### Tarea correspondiente a la fase de requisitos
 
-### Caso de uso 5
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/4c760f3c-098c-479a-987b-b89014c5441d)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/71ec98b5-e143-419b-8951-d725460c9f5a)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/c39589d2-7900-4fd2-8373-b2db00f610c1)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/8887471f-9577-4b4c-815e-f0d2ce62c7b2)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/6f53c4ec-3ac7-4eba-ab16-4cebba2557a5)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/c82b2876-9222-420b-98a6-78e5fc68c194)
+
+# Proceso seguido en los casos de uso con Hugo Peña Cantonero como informador
+
+## Caso de uso 5
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso estructural, se estableció su prioridad como máxima.
 
@@ -114,7 +400,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/fd2662c3-5a00-49b0-b2f0-15514c2f06d1)
 
-### Caso de uso 6
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/3360994e-e4b5-41b2-9fcc-552755fb7b1e)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/c6e9873c-c0ca-422c-9c8f-9723542125e1)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/a33c373b-2cbc-441a-a773-e27c71dfbf6c)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/fd8fd9d8-25ec-4512-94b3-37ed9be9d3c6)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/4fdc0690-fbe0-4e7a-92af-89f4780e1d6e)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/54d99225-5b7f-46d9-b5ea-95d0566da1c9)
+
+## Caso de uso 6
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso estructural, se estableció su prioridad como máxima.
 
@@ -132,7 +490,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/67216979-211b-464f-a744-6e9edc16ab5e)
 
-### Caso de uso 7
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/78deb0eb-d1fe-4e6c-ba72-41096cd927eb)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/0df15a7f-6b59-4a34-b40f-062074e747bc)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/e516b816-97de-4cae-8690-2cc78d60f86a)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/f7734ca8-d93e-42b2-840a-f7096be4ae55)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/5cce956c-4393-4584-ba71-62b34f1d83c0)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/e155992f-ae40-4927-b9e3-983f0c24aedf)
+
+## Caso de uso 7
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -150,7 +580,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/156e80ec-1e13-467a-99da-75fa00830227)
 
-### Caso de uso 8
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/3d2628e8-b044-4e39-9e28-14f339f1acf9)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/9d077d21-da1c-4a01-9704-160c20b45b01)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/1068864a-e86b-46ec-bb2e-48f233ae8f37)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/3000d468-e84b-46dd-a473-a8a4c159d0f5)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/c38ace12-2d85-48f8-8fcf-d8973e7df2c9)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/5383b0a6-d9e6-4ff6-9c24-bc4ffe2eb6be)
+
+## Caso de uso 8
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -168,9 +670,81 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/8b7279f5-a690-45bc-8178-c9a03f03dc68)
 
-## Casos de uso con Javier González Béjar como informador
+### Tarea correspondiente a la fase de requisitos
 
-### Caso de uso 9
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/f91348d8-8ea1-40f7-90f1-6f161bd5c213)
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/1450883b-51ab-4c1e-95f0-21559a5ed58b)
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/026158a5-ebda-469a-97a9-f563be686022)
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/24e0fdc5-3d56-402c-9e52-8d534600bf0b)
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/629754f6-5236-4d9b-bbed-e6ac6fa593df)
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+![image](https://github.com/user-attachments/assets/0158a8ae-6ad5-4b92-9175-610701887e28)
+
+# Proceso seguido en los casos de uso con Javier González Béjar como informador
+
+## Caso de uso 9
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -188,7 +762,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/7dbcf717-c5f2-442e-9181-13654304d817)
 
-### Caso de uso 10
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+## Caso de uso 10
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -206,7 +852,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/e9963d36-5be0-4509-951f-5ebe7e3ca972)
 
-### Caso de uso 11
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+## Caso de uso 11
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -224,7 +942,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/3a035b39-917c-4edc-850a-5c5de1d30022)
 
-### Caso de uso 12
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+## Caso de uso 12
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -242,9 +1032,81 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/77ef137c-9a91-4d69-99fe-8296dd5024bc)
 
-## Casos de uso con Alberto Fernández Palomo como informador
+### Tarea correspondiente a la fase de requisitos
 
-### Caso de uso 13
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+# Proceso seguido en los casos de uso con Alberto Fernández Palomo como informador
+
+## Caso de uso 13
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -262,7 +1124,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/3fb47df8-d450-4b70-bae1-b30f20ac98f2)
 
-### Caso de uso 14
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+## Caso de uso 14
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -280,7 +1214,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/0d03416b-5b6f-4204-bcca-3e674d70492e)
 
-### Caso de uso 15
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+## Caso de uso 15
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -298,7 +1304,79 @@ Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependenc
 
 ![image](https://github.com/user-attachments/assets/d7c83ff4-b469-4902-a7e4-045de4783d08)
 
-### Caso de uso 16
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+## Caso de uso 16
 
 La tarea épica correspondiente a este caso de uso fue titulada y descrita detalladamente. Al tratarse de un caso de uso no estructural, se estableció su prioridad como media.
 
@@ -315,3 +1393,75 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
 ![image](https://github.com/user-attachments/assets/c96ccb9f-8373-4000-ae2e-40eac3ed88ec)
+
+### Tarea correspondiente a la fase de requisitos
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de análisis y diseño
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de implementación
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de integración
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de test
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
+
+### Tarea correspondiente a la fase de despliegue
+
+Esta tarea fue titulada y descrita detalladamente.
+
+Tras esto, se establecieron sus etiquetas, su persona asignada, su tarea épica principal, su sprint y su estimación inicial.
+
+A continuación, se añadieron sus incidencias secundarias, correspondientes a cada una de sus actividades.
+
+Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
+
+// image
