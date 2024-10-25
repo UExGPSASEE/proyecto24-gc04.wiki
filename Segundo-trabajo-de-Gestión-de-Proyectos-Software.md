@@ -18,21 +18,21 @@ Una vez completado el paso anterior, se han generado las incidencias épicas nec
 
 A estas incidencias se vincularán más adelante las tareas que se generen. Cabe destacar que las épicas asociadas a los casos de uso estructurales se han marcado con la prioridad más alta (Highest), mientras que las restantes se han clasificado con una prioridad media (Medium).
 
-## Sr. Marrón
-### Proceso seguido
-#### Equipo
+## Configuración del equipo
 
-#### Asignación de casos de uso
 
-#### Creación de tareas
+### Sr. Marrón
+#### Proceso seguido
 
+##### Asignación de casos de uso
+
+##### Creación de tareas
 
 
 
 
 ## Sr. Naranja
 ### Proceso seguido
-#### Equipo
 
 #### Asignación de casos de uso
 
@@ -41,25 +41,23 @@ A estas incidencias se vincularán más adelante las tareas que se generen. Cabe
 
 
 
-## Sr. Blanco
-### Proceso seguido
-#### Equipo
+### Sr. Blanco
+#### Proceso seguido
 
-#### Asignación de casos de uso
+##### Asignación de casos de uso
 
-#### Creación de tareas
-
+##### Creación de tareas
 
 
 
 
 
-## Sr. Azul
-### Proceso seguido
-#### Equipo
 
-#### Asignación de casos de uso
+### Sr. Azul
+#### Proceso seguido
 
-#### Creación de tareas
+##### Asignación de casos de uso
+
+##### Creación de tareas
 
 
