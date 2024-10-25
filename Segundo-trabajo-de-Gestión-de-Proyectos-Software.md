@@ -1134,7 +1134,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/2f8a9815-f71c-4737-b932-6fc368f5a1f4)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -1146,7 +1146,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/e5857122-de92-43bc-8240-e0737b93e854)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -1158,7 +1158,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/411d348b-1160-44b3-bdf3-564ff71d4481)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -1170,7 +1170,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/23d497e9-0d3f-4dce-8781-602ed01b073a)
 
 ### Tarea correspondiente a la fase de test
 
@@ -1182,7 +1182,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/ec416f6d-8394-4000-931a-b46d6929b05c)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -1194,7 +1194,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/b4b27d5b-5485-40b9-99a6-2fada87fc43a)
 
 ## Caso de uso 14
 
@@ -1224,7 +1224,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/4f751d02-9526-4302-9304-ab5e4939ad7e)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -1236,7 +1236,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/ee132136-ae09-484d-9367-dc0c313c75b8)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -1248,7 +1248,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/775ced6f-8620-41dc-bdf7-e58c43d6e8bd)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -1260,7 +1260,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/83d7d6f3-27ae-4353-95da-e32f73c56caa)
 
 ### Tarea correspondiente a la fase de test
 
@@ -1272,7 +1272,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/e63359fc-ce3a-4c55-a004-eeda1f8667a8)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -1284,7 +1284,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/01325ba9-3ca8-4676-bc0f-a085ae897fac)
 
 ## Caso de uso 15
 
@@ -1314,7 +1314,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/b905c10e-151b-4c94-ac6c-345d906a318f)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -1326,7 +1326,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/e2d47ca0-fd7c-4268-8f49-08440f7a3532)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -1338,7 +1338,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/3ec7d311-d932-4134-beb7-46d44ab7fd0c)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -1350,7 +1350,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/8e241313-cf86-4f9a-a26a-c273135834b7)
 
 ### Tarea correspondiente a la fase de test
 
@@ -1362,7 +1362,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/555d6a29-922f-407e-84e2-925f31b815f3)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -1374,7 +1374,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/d4454893-0fb0-4ec4-a04c-e710dd703363)
 
 ## Caso de uso 16
 
@@ -1404,7 +1404,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/3b4c28a3-c6a3-4386-8e64-ebaca61af2e8)
 
 ### Tarea correspondiente a la fase de análisis y diseño
 
@@ -1416,7 +1416,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/46e4c9e1-2f42-47ea-80ef-0b13f899d62a)
 
 ### Tarea correspondiente a la fase de implementación
 
@@ -1428,7 +1428,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/b9d715a9-8a77-4bcd-8256-1cb750cfff7a)
 
 ### Tarea correspondiente a la fase de integración
 
@@ -1440,7 +1440,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/831fc4bf-4e53-49d6-8c1d-35ed86e0c0c2)
 
 ### Tarea correspondiente a la fase de test
 
@@ -1452,7 +1452,7 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/c863277d-2266-425e-8ea3-a739e2829d61)
 
 ### Tarea correspondiente a la fase de despliegue
 
@@ -1464,4 +1464,4 @@ A continuación, se añadieron sus incidencias secundarias, correspondientes a c
 
 Finalmente, se añadieron sus incidencias vinculadas para reflejar sus dependencias.
 
-// image
+![image](https://github.com/user-attachments/assets/9621eaab-4234-4a60-876e-3123e8b39033)
