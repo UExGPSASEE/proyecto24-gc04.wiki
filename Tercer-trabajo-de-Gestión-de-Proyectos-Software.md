@@ -708,3 +708,26 @@ git push -u origin develop
 A lo largo del proceso de desarrollo de este caso de uso, se realizó el seguimiento de las tareas en _Jira_ de manera paralela a los cambios en _GitHub_. La tarea épica correspondiente a este caso de uso se marcó como `En curso` en _Jira_, junto con las tareas asociadas a las fases del proceso _Requerimientos (R)_, _Análisis y Diseño (A&D)_, _Implementación (IMP)_ e _Integración (INT)_, según se avanzaba en cada una de ellas.
 
 Simultáneamente, se registró el trabajo realizado en las subtareas de cada tarea y estas se marcaron como `Finalizada` cuando correspondía. Esto permitió mantener un flujo de trabajo bien documentado y asegurarse de que se cumplían los plazos establecidos para cada una de las fases del desarrollo, tanto a nivel de tareas principales como de sus subtareas.
+
+# Integración final de `develop` a `main`
+
+Una vez completados todos los cambios y verificaciones necesarias en las ramas específicas de los casos de uso, se procedió a integrar los cambios de la rama `develop` en la rama `main` para consolidar todo el trabajo realizado. Los pasos realizados fueron los siguientes:
+
+1. Se cambió a la rama `main`:
+```
+git checkout main
+```
+2. Se integraron los cambios de la rama `develop` en `main` sin hacer un avance rápido (`--no-ff`):
+```
+git merge --no-ff develop
+```
+3. Se registraron los cambios localmente:
+```
+git commit -m "develop to main commit"
+```
+4. Finalmente, se reflejaron los cambios en la rama `main` del repositorio remoto:
+```
+git push -u origin main
+```
+
+Este proceso aseguró que todos los cambios realizados en las ramas de los casos de uso fueran correctamente integrados en la rama principal del proyecto, consolidando así las últimas modificaciones para ser desplegadas o para futuras fases de desarrollo.
