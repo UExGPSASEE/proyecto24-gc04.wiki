@@ -2,8 +2,6 @@
 
 ## Preparación del proyecto individual
 
-Para crear una copia individual de la última versión del proyecto:
-
 1. Se accede a la página principal este repositorio:
 
 ![image](https://github.com/user-attachments/assets/775c9a01-4ad4-4c6b-ae09-5ae90fefc940)
@@ -24,8 +22,6 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 ![image](https://github.com/user-attachments/assets/68525f76-5e54-47fc-9c21-b0225f4ffc30)
 
-En este caso concreto, se procede de la siguiente manera dentro de esta incidencia:
-
 1. Se añade una incidencia secundaria dentro de esta.
 
 2. Se la titula como "SCM - JAVIER GONZÁLEZ BÉJAR".
@@ -40,12 +36,53 @@ En este caso concreto, se procede de la siguiente manera dentro de esta incidenc
 
 ![image](https://github.com/user-attachments/assets/d9494f5a-cfe1-4677-b25a-774e764b931d)
 
+## Conexión del proyecto con SonarCloud
 
+1. Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
 
+![image](https://github.com/user-attachments/assets/d746bf0d-47eb-4635-8ae4-46b819c87879)
 
+2. Se pulsa en "Log in" para acceder a la siguiente página:
 
+![image](https://github.com/user-attachments/assets/90d7203a-7572-4d97-8e55-9cbf04bf5cea)
 
+3. Se pulsa en "GITHUB" para acceder a la siguiente página:
 
+![image](https://github.com/user-attachments/assets/b850f50c-7eca-47b5-8fd9-b33065dc0b2d)
 
+4. Se pulsa en "Authorize SonarQubeCloud" para acceder a la siguiente página:
 
+![image](https://github.com/user-attachments/assets/f957b0c7-2c91-41f3-91b0-0a9da3fd70b8)
 
+5. Se pulsa en "Import an organization" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/6b0d355c-e7bc-4785-89e1-936d447bd1ac)
+
+6. Se pulsa en "jgonzalerj" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/92c0dc67-8e89-4d1c-a81f-186db9449ffd)
+
+7. Se marca la opción "Only select repositories".
+
+8. Se pulsa en "Select repositories".
+
+9. Se selecciona "jgonzalerj/proyecto24-gc04".
+
+![image](https://github.com/user-attachments/assets/171985e5-fe9d-4e38-8825-a16eec99dfb1)
+
+10. Se pulsa en "Install" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/043ac4fd-e7f2-4ed5-90c0-387df24638cd)
+
+11. Se introduce la contraseña en "Password".
+
+12. Se pulsa en "Confirm" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/7e13b763-b2fb-4b7d-a635-a0249f3f174e)
+
+13. Se dejan los campos "Name" y "Key" como vienen por defecto.
+
+14. En "Choose a plan", se pulsa en "Select Free":
+
+![image](https://github.com/user-attachments/assets/17f6f9ba-0b33-4723-97b6-2586e20a653f)
+ 
