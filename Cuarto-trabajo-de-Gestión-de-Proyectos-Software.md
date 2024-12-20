@@ -111,7 +111,7 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 6. Se pulsa en "Generate Token" para generar el token, mostrándose un mensaje de confirmación, el valor del token y el nuevo token en "Existing Tokens".
 
-![image](https://github.com/user-attachments/assets/cca37295-1af4-43a8-941d-675f1b77471c)
+![image](https://github.com/user-attachments/assets/f438348d-acf4-461e-a24a-ea15e1852a2c)
 
 7. Se guarda el valor del token para más adelante.
 
