@@ -36,7 +36,7 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 ![image](https://github.com/user-attachments/assets/d9494f5a-cfe1-4677-b25a-774e764b931d)
 
-## Conexión del proyecto con SonarCloud
+## Vinculación de la organización de GitHub con SonarCloud
 
 1. Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
 
@@ -84,5 +84,41 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 14. En "Choose a plan", se pulsa en "Select Free":
 
-![image](https://github.com/user-attachments/assets/17f6f9ba-0b33-4723-97b6-2586e20a653f)
- 
+![image](https://github.com/user-attachments/assets/f59b135f-2036-4c13-82c3-751b55ceb8a9)
+![image](https://github.com/user-attachments/assets/0804b242-652c-41e8-95c2-5d48958b243a)
+
+15. Se pulsa en "Create Organization".
+
+## Conexión del proyecto con SonarCloud
+
+1. Se accede a la organización en SonarCloud mediante [https://sonarcloud.io/organizations/jgonzalerj/projects](https://sonarcloud.io/organizations/jgonzalerj/projects).
+
+![image](https://github.com/user-attachments/assets/4e9186c9-4687-4ed1-a5da-27077d8fa1fa)
+
+2. Se pulsa en "Account" (el icono de arriba a la derecha).
+
+![image](https://github.com/user-attachments/assets/a7d7d931-8445-41fe-8abd-bc6f97a60df7)
+
+3. Se pulsa en "My Account" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/2050f5f6-35ba-4487-8dc1-99b939ff801f)
+
+4. Se pulsa en "Security" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/0e8c3e88-9487-4373-ba9c-66d4123322d0)
+
+5. Se introduce en "Enter Token Name" el nombre "SONAR_TOKEN".
+
+6. Se pulsa en "Generate Token" para generar el token, mostrándose un mensaje de confirmación, el valor del token y el nuevo token en "Existing Tokens".
+
+![image](https://github.com/user-attachments/assets/cca37295-1af4-43a8-941d-675f1b77471c)
+
+7. Se accede al repositorio en GitHub mediante [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04).
+
+![image](https://github.com/user-attachments/assets/b7527cbb-9653-4d1c-bb74-1ba3fffa3fde)
+
+8. Se pulsa en "Settings" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/3008b7df-fdc2-42ac-8225-dfc1b6e9f29a)
+
+
