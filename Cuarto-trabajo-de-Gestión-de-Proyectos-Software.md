@@ -36,7 +36,7 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 ![image](https://github.com/user-attachments/assets/d9494f5a-cfe1-4677-b25a-774e764b931d)
 
-## Vinculación de la organización de GitHub con SonarCloud
+## Configuración del proyecto en SonarCloud
 
 1. Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
 
@@ -89,7 +89,7 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 15. Se pulsa en "Create Organization".
 
-## Conexión del proyecto con SonarCloud
+## Creación del token en SonarCloud
 
 1. Se accede a la organización en SonarCloud mediante [https://sonarcloud.io/organizations/jgonzalerj/projects](https://sonarcloud.io/organizations/jgonzalerj/projects).
 
@@ -113,12 +113,29 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 ![image](https://github.com/user-attachments/assets/cca37295-1af4-43a8-941d-675f1b77471c)
 
-7. Se accede al repositorio en GitHub mediante [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04).
+7. Se guarda el valor del token para más adelante.
+
+## Configuración del token en GitHub
+
+1. Se accede al repositorio en GitHub mediante [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04).
 
 ![image](https://github.com/user-attachments/assets/b7527cbb-9653-4d1c-bb74-1ba3fffa3fde)
 
-8. Se pulsa en "Settings" para acceder a la siguiente página:
+2. Se pulsa en "Settings" para acceder a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/3008b7df-fdc2-42ac-8225-dfc1b6e9f29a)
+![image](https://github.com/user-attachments/assets/1050861e-80e6-48a2-9e05-d1294a47177d)
 
+3. Se pulsa en "Secrets and variables" y en "Actions" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/dedffd00-d678-408c-b760-2a906c46e407)
+
+4. Se pulsa en "New repository secret" para acceder a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/6027ea4f-2d9d-429f-b484-da8057ad614d)
+
+5. Se introduce en "Name" el nombre "SONAR_TOKEN".
+
+6. Se introduce en "Secret" el valor del token generado anteriormente en SonarCloud.
+
+7. Se pulsa en "Add secret" para añadir el valor del token como un secreto del repositorio.
 
