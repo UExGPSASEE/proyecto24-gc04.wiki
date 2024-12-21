@@ -105,7 +105,7 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 *  Se pulsa en `Create project`.
 
-## Primera ejecución mediante GitHub Actions
+## Configuración del método de análisis del proyecto
 
 *  Se accede a la página [https://sonarcloud.io/project/overview?id=jgonzalerj_proyecto24-gc04](https://sonarcloud.io/project/overview?id=jgonzalerj_proyecto24-gc04):
 
@@ -142,12 +142,92 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 ![image](https://github.com/user-attachments/assets/8a6dff09-c05c-4018-9074-52ca863e9557)
 ![image](https://github.com/user-attachments/assets/1683e6c2-3232-4f52-b58d-4465d34848df)
 
+## Definición del flujo de trabajo
+
 *  Se accede a la página [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04):
 
 ![image](https://github.com/user-attachments/assets/d98c82b4-d534-4526-81dd-4a1b931cd251)
 
+*  Se pulsa en `Add file` y en `Create new file` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/35f5fc96-99f0-414b-a5b9-f2d214ac381c)
+
+*  En `Name your file...` se introduce ".github/workflows/build.yml".
+
+*  Se introduce el siguiente contenido en este archivo:
+
+```
+name: Build
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  sonarqube:
+    name: SonarQube
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Shallow clones should be disabled for a better relevancy of analysis
+      - name: SonarQube Scan
+        uses: SonarSource/sonarqube-scan-action@v4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+``` 
+
+*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana:
+
+![image](https://github.com/user-attachments/assets/4a5ff4b6-c922-4695-863c-ebd23ae936bc)
+
+*  En `Commit message` se introduce "GC04-348 Creation of .github/workflows/build.yml".
+
+*  Se marca la opción `Commit directly to the main branch`.
+
+*  Se pulsa en `Commit changes`.
+
+## Configuración de los detalles del análisis
+
+*  Se accede a la página [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04):
+
+![image](https://github.com/user-attachments/assets/d98c82b4-d534-4526-81dd-4a1b931cd251)
+
+*  Se pulsa en `Add file` y en `Create new file` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/35f5fc96-99f0-414b-a5b9-f2d214ac381c)
+
+*  En `Name your file...` se introduce "sonar-project.properties".
+
+*  Se introduce el siguiente contenido en este archivo:
+
+```
+sonar.projectKey=jgonzalerj_proyecto24-gc04
+sonar.organization=jgonzalerj
+
+# This is the name and version displayed in the SonarCloud UI.
+#sonar.projectName=proyecto24-gc04
+#sonar.projectVersion=1.0
 
 
+# Path is relative to the sonar-project.properties file. Replace "\" by "/" on Windows.
+#sonar.sources=.
+
+# Encoding of the source code. Default is default system encoding
+#sonar.sourceEncoding=UTF-8
+``` 
+
+*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana:
+
+![image](https://github.com/user-attachments/assets/db40ac95-3191-4459-8d41-eab86e94ad0d)
+
+*  En `Commit message` se introduce "GC04-348 Creation of sonar-project.properties".
+
+*  Se marca la opción `Commit directly to the main branch`.
+
+*  Se pulsa en `Commit changes`.
 
 
 
