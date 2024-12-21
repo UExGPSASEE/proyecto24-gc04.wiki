@@ -423,6 +423,16 @@ La corrección se refleja en el siguiente bloque de código:
 
 De este modo, se resuelve la incidencia que se daba porque la variable integrada `id` era ocultada por una variable local con el mismo nombre.
 
-Una vez resueltas las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto.
-
 ## Ejecución del análisis del proyecto con las incidencias resueltas
+
+Una vez resueltas las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto y entonces tiene lugar la ejecución automática del análisis en SonarCloud. Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
+
+![image](https://github.com/user-attachments/assets/a07e84e5-089d-42d8-bbc6-5f668743a061)
+
+Como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, se ha producido una mejora debido a la resolución de una incidencia de seguridad y 3 incidencias de mantenibilidad.
+
+Si se pulsa en `Activity`, se puede observar la siguiente gráfica reflejando un descenso de las incidencias de 199 a 195:
+
+![image](https://github.com/user-attachments/assets/21c4cef2-9675-4b1e-a072-446296ed2f02)
+
+Finalmente, se registra en la tarea de Jira "SCM - JAVIER GONZÁLEZ BÉJAR" el tiempo empleado y la fecha de inicio de esta y se marca como `FINALIZADA`.
