@@ -308,9 +308,9 @@ A partir de ahora, se deberá configurar la variable de entorno `SECRET_KEY` ant
 
 *  Se abre el archivo `Django-api/NetflixContent/content/migrations/0001_initial.py` del repositorio local.
 
-*  Se define la constante `DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'`.
+*  Se define la constante `CONTENT_DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'`.
 
-*  Se reemplaza la cadena `'The brief summary or synopsis of the content.'` por la constante `DESCRIPTION_HELP_TEXT` en el resto del código.
+*  Se reemplaza la cadena `'The brief summary or synopsis of the content.'` por la constante `CONTENT_DESCRIPTION_HELP_TEXT` en el resto del código.
 
 La corrección se refleja en el siguiente bloque de código:
 
@@ -322,7 +322,7 @@ import django.db.models.deletion
 from decimal import Decimal
 from django.db import migrations, models
 
-DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'
+CONTENT_DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'
 
 class Migration(migrations.Migration):
     ...
@@ -331,7 +331,7 @@ class Migration(migrations.Migration):
         migrations.CreateModel(
             name='Movie',
             fields=[
-                ('description', models.TextField(help_text=DESCRIPTION_HELP_TEXT)),
+                ('description', models.TextField(help_text=CONTENT_DESCRIPTION_HELP_TEXT)),
                 ...
             ]
             ...
@@ -339,7 +339,7 @@ class Migration(migrations.Migration):
         migrations.CreateModel(
             name='Series',
             fields=[
-                ('description', models.TextField(help_text=DESCRIPTION_HELP_TEXT)),
+                ('description', models.TextField(help_text=CONTENT_DESCRIPTION_HELP_TEXT)),
                 ...
             ]
             ...
@@ -347,7 +347,7 @@ class Migration(migrations.Migration):
         migrations.CreateModel(
             name='Episode',
             fields=[
-                ('description', models.TextField(help_text=DESCRIPTION_HELP_TEXT)),
+                ('description', models.TextField(help_text=CONTENT_DESCRIPTION_HELP_TEXT)),
                 ...
             ]
             ...
