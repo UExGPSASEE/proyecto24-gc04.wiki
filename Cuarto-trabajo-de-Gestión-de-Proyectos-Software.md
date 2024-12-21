@@ -121,7 +121,7 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 *  Se desmarca la opción `Switch off Automatic Analysis`.
 
-*  Se pulsa sobre `Settings > Secrets > Actions` y se accede a:
+*  Se pulsa sobre `Settings > Secrets > Actions` y se accede a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/dedffd00-d678-408c-b760-2a906c46e407)
 
