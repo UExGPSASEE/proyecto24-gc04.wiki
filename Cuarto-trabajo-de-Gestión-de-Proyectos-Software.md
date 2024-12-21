@@ -425,7 +425,11 @@ De este modo, se resuelve la incidencia que se daba porque la variable integrada
 
 ## Ejecución del análisis del proyecto con las incidencias resueltas
 
-Una vez resueltas las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto y entonces tiene lugar la ejecución automática del análisis en SonarCloud. Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
+Una vez resueltas las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto y entonces tiene lugar la ejecución automática del análisis en SonarCloud:
+
+![image](https://github.com/user-attachments/assets/e7352f7d-124a-4eb8-9644-f9d0583bf033)
+
+Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
 
 ![image](https://github.com/user-attachments/assets/a07e84e5-089d-42d8-bbc6-5f668743a061)
 
