@@ -290,3 +290,9 @@ A partir de ahora, se deberá configurar la variable de entorno `SECRET_KEY` ant
 ![image](https://github.com/user-attachments/assets/fe24a833-4d14-4eaf-ba40-b21220d5b239)
 
 *  Se abre el archivo `Django-api/NetflixContent/content/migrations/0001_initial.py` del repositorio local.
+
+*  Se define la constante `DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'`.
+
+*  Se reemplaza la cadena `'The brief summary or synopsis of the content.'` por la constante `DESCRIPTION_HELP_TEXT` en el resto del código.
+
+De este modo, se resuelve la incidencia que se daba porque se duplicaba la cadena `'The brief summary or synopsis of the content.'` a lo largo del código.
