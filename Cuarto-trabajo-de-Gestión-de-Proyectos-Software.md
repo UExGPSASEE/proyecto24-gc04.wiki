@@ -219,7 +219,7 @@ sonar.organization=jgonzalerj
 #sonar.sourceEncoding=UTF-8
 ``` 
 
-*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana:
+*  Se pulsa en `Commit changes...` y se accede a la siguiente ventana:
 
 ![image](https://github.com/user-attachments/assets/db40ac95-3191-4459-8d41-eab86e94ad0d)
 
@@ -229,5 +229,8 @@ sonar.organization=jgonzalerj
 
 *  Se pulsa en `Commit changes`.
 
+## Realización de la primera ejecución
 
+Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se realiza automáticamente la primera ejecución. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
 
+![image](https://github.com/user-attachments/assets/546dc3d1-290f-4129-b552-17e5592a2cf9)
