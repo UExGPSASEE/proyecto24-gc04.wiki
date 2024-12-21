@@ -234,3 +234,11 @@ sonar.organization=jgonzalerj
 Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se realiza automáticamente la primera ejecución. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
 
 ![image](https://github.com/user-attachments/assets/546dc3d1-290f-4129-b552-17e5592a2cf9)
+
+Si se pulsa en `Issues`, se accede a una página en la que se muestra el listado de incidencias existentes:
+
+![image](https://github.com/user-attachments/assets/f435fde9-846b-4a65-b18b-9481e57a68a4)
+
+## Resolución de incidencias
+
+
