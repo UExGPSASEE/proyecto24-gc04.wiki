@@ -229,9 +229,9 @@ sonar.organization=jgonzalerj
 
 *  Se pulsa en `Commit changes`.
 
-## Realización de la primera ejecución
+## Ejecución del primer análisis del proyecto
 
-Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se realiza automáticamente la primera ejecución. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
+Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se ejecuta automáticamente el primer análisis. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
 
 ![image](https://github.com/user-attachments/assets/546dc3d1-290f-4129-b552-17e5592a2cf9)
 
@@ -423,6 +423,6 @@ La corrección se refleja en el siguiente bloque de código:
 
 De este modo, se resuelve la incidencia que se daba porque la variable integrada `id` era ocultada por una variable local con el mismo nombre.
 
-Ahora que se han resuelto las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto.
+Una vez resueltas las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto.
 
-## Realización de la ejecución con las incidencias resueltas
+## Ejecución del análisis del proyecto con las incidencias resueltas
