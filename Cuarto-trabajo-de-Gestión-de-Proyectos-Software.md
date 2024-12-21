@@ -2,17 +2,17 @@
 
 ## Preparación del proyecto individual
 
-1. Se accede a la página principal este repositorio:
+*  Se accede a la página principal este repositorio:
 
 ![image](https://github.com/user-attachments/assets/775c9a01-4ad4-4c6b-ae09-5ae90fefc940)
 
-2. Se pulsa en "Fork" para acceder a la página "Create a new fork":
+*  Se pulsa en `Fork` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/f3dcc42d-a0f1-4525-bfce-17ed1e2ffbd6)
 
-3. Se dejan los valores como vienen establecidos por defecto.
+*  Se dejan los valores como vienen establecidos por defecto.
 
-4. Se pulsa en "Create fork" para crear la copia individual y acceder a ella:
+*  Se pulsa en `Create fork` para crear la copia individual y acceder a ella:
 
 ![image](https://github.com/user-attachments/assets/75eb440d-8676-48a1-abd6-c48bdd1266eb)
 
@@ -22,120 +22,132 @@ Para gestionar el progreso del mantenimiento del código fuente, se ha creado un
 
 ![image](https://github.com/user-attachments/assets/68525f76-5e54-47fc-9c21-b0225f4ffc30)
 
-1. Se añade una incidencia secundaria dentro de esta.
+*  Se añade una incidencia secundaria dentro de esta.
 
-2. Se la titula como "SCM - JAVIER GONZÁLEZ BÉJAR".
+*  Se la titula como "SCM - JAVIER GONZÁLEZ BÉJAR".
 
-3. Se accede a la nueva incidencia.
+*  Se accede a la nueva incidencia.
 
-4. Se le añade una descripción, especificando que se trata de la parte correspondiente a Javier González Béjar.
+*  Se le añade una descripción, especificando que se trata de la parte correspondiente a Javier González Béjar.
 
-5. Se le asigna a Javier González Béjar.
+*  Se le asigna a Javier González Béjar.
 
-6. Se le asignan las etiquetas `MAINTENANCE` y `SONARCLOUD`.
+*  Se le asignan las etiquetas `MAINTENANCE` y `SONARCLOUD`.
 
 ![image](https://github.com/user-attachments/assets/d9494f5a-cfe1-4677-b25a-774e764b931d)
 
-## Configuración del proyecto en SonarCloud
+## Importación del proyecto en SonarCloud
 
-1. Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
+*  Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
 
 ![image](https://github.com/user-attachments/assets/d746bf0d-47eb-4635-8ae4-46b819c87879)
 
-2. Se pulsa en "Log in" para acceder a la siguiente página:
+*  Se pulsa en `Log in` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/90d7203a-7572-4d97-8e55-9cbf04bf5cea)
 
-3. Se pulsa en "GITHUB" para acceder a la siguiente página:
+*  Se pulsa en `GITHUB` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/b850f50c-7eca-47b5-8fd9-b33065dc0b2d)
 
-4. Se pulsa en "Authorize SonarQubeCloud" para acceder a la siguiente página:
+*  Se pulsa en `Authorize SonarQubeCloud` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/f957b0c7-2c91-41f3-91b0-0a9da3fd70b8)
 
-5. Se pulsa en "Import an organization" para acceder a la siguiente página:
+*  Se pulsa en `Import an organization` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/6b0d355c-e7bc-4785-89e1-936d447bd1ac)
 
-6. Se pulsa en "jgonzalerj" para acceder a la siguiente página:
+*  Se pulsa en `jgonzalerj` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/92c0dc67-8e89-4d1c-a81f-186db9449ffd)
 
-7. Se marca la opción "Only select repositories".
+*  Se marca la opción `Only select repositories`.
 
-8. Se pulsa en "Select repositories".
+*  Se pulsa en `Select repositories`.
 
-9. Se selecciona "jgonzalerj/proyecto24-gc04".
+*  Se selecciona `jgonzalerj/proyecto24-gc04`:
 
 ![image](https://github.com/user-attachments/assets/171985e5-fe9d-4e38-8825-a16eec99dfb1)
 
-10. Se pulsa en "Install" para acceder a la siguiente página:
+*  Se pulsa en `Install` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/043ac4fd-e7f2-4ed5-90c0-387df24638cd)
 
-11. Se introduce la contraseña en "Password".
+*  Se introduce la contraseña en `Password`.
 
-12. Se pulsa en "Confirm" para acceder a la siguiente página:
+*  Se pulsa en `Confirm` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/7e13b763-b2fb-4b7d-a635-a0249f3f174e)
 
-13. Se dejan los campos "Name" y "Key" como vienen por defecto.
+*  Se dejan los campos `Name` y `Key` como vienen por defecto.
 
-14. En "Choose a plan", se pulsa en "Select Free":
+*  En `Choose a plan`, se pulsa en `Select Free`:
 
 ![image](https://github.com/user-attachments/assets/f59b135f-2036-4c13-82c3-751b55ceb8a9)
 ![image](https://github.com/user-attachments/assets/0804b242-652c-41e8-95c2-5d48958b243a)
 
-15. Se pulsa en "Create Organization".
-
-## Creación del token en SonarCloud
-
-1. Se accede a la organización en SonarCloud mediante [https://sonarcloud.io/organizations/jgonzalerj/projects](https://sonarcloud.io/organizations/jgonzalerj/projects).
+*  Se pulsa en `Create Organization` y se accede a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/4e9186c9-4687-4ed1-a5da-27077d8fa1fa)
 
-2. Se pulsa en "Account" (el icono de arriba a la derecha).
+*  Se pulsa en `Analyze a new project` y se accede a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/a7d7d931-8445-41fe-8abd-bc6f97a60df7)
+![image](https://github.com/user-attachments/assets/6cd3df29-6b0a-42df-8df3-d1fd8232feb7)
 
-3. Se pulsa en "My Account" para acceder a la siguiente página:
+*  Se marca el proyecto `proyecto24-gc04`.
 
-![image](https://github.com/user-attachments/assets/2050f5f6-35ba-4487-8dc1-99b939ff801f)
+*  Se pulsa en `Set Up` y se accede a la siguiente página:
 
-4. Se pulsa en "Security" para acceder a la siguiente página:
+![image](https://github.com/user-attachments/assets/be9042bf-da87-4582-972d-4ccfebc4d09e)
 
-![image](https://github.com/user-attachments/assets/0e8c3e88-9487-4373-ba9c-66d4123322d0)
+*  Se marca la opción `Previous version`.
 
-5. Se introduce en "Enter Token Name" el nombre "SONAR_TOKEN".
+*  Se pulsa en `Create project`.
 
-6. Se pulsa en "Generate Token" para generar el token, mostrándose un mensaje de confirmación, el valor del token y el nuevo token en "Existing Tokens".
+## Primera ejecución mediante GitHub Actions
 
-![image](https://github.com/user-attachments/assets/f438348d-acf4-461e-a24a-ea15e1852a2c)
+*  Se accede a la página [https://sonarcloud.io/project/overview?id=jgonzalerj_proyecto24-gc04](https://sonarcloud.io/project/overview?id=jgonzalerj_proyecto24-gc04):
 
-7. Se guarda el valor del token para más adelante.
+![image](https://github.com/user-attachments/assets/29901ea7-06ae-4d92-8f16-cba018a10561)
 
-## Configuración del token en GitHub
+*  Se deja el cursor sobre `⚙️`, se pulsa en `Analysis Method` y se accede a la siguiente página:
 
-1. Se accede al repositorio en GitHub mediante [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04).
+![image](https://github.com/user-attachments/assets/bf6cb27a-dd60-4ba4-9771-4b1ee0a6c652)
 
-![image](https://github.com/user-attachments/assets/b7527cbb-9653-4d1c-bb74-1ba3fffa3fde)
+*  Se pulsa en `With GitHub Actions` y se accede a la siguiente página:
 
-2. Se pulsa en "Settings" para acceder a la siguiente página:
+![image](https://github.com/user-attachments/assets/cf751ee5-4f9b-4386-9bd6-98f0096ad2ea)
 
-![image](https://github.com/user-attachments/assets/1050861e-80e6-48a2-9e05-d1294a47177d)
+*  Se desmarca la opción `Switch off Automatic Analysis`.
 
-3. Se pulsa en "Secrets and variables" y en "Actions" para acceder a la siguiente página:
+*  Se pulsa sobre `Settings > Secrets > Actions` y se accede a:
 
 ![image](https://github.com/user-attachments/assets/dedffd00-d678-408c-b760-2a906c46e407)
 
-4. Se pulsa en "New repository secret" para acceder a la siguiente página:
+*  Se pulsa en `New repository secret` para acceder a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/6027ea4f-2d9d-429f-b484-da8057ad614d)
 
-5. Se introduce en "Name" el nombre "SONAR_TOKEN".
+*  Se introduce en `Name` el nombre `SONAR_TOKEN`.
 
-6. Se introduce en "Secret" el valor del token generado anteriormente en SonarCloud.
+*  Se introduce en `Secret` el valor del token que se indica en la página de SonarCloud.
 
-7. Se pulsa en "Add secret" para añadir el valor del token como un secreto del repositorio.
+*  Se pulsa en `Add secret` para añadir el valor del token como un secreto del repositorio.
+
+*  Se vuelve a la página de SonarCloud.
+
+*  Se selecciona `Other (for JS, TS, Go, Python, PHP, ...)` y `Windows` y se obtiene el siguiente contenido:
+
+![image](https://github.com/user-attachments/assets/8a6dff09-c05c-4018-9074-52ca863e9557)
+![image](https://github.com/user-attachments/assets/1683e6c2-3232-4f52-b58d-4465d34848df)
+
+*  Se accede a la página [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04):
+
+![image](https://github.com/user-attachments/assets/d98c82b4-d534-4526-81dd-4a1b931cd251)
+
+
+
+
+
 
