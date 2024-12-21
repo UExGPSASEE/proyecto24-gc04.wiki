@@ -241,4 +241,52 @@ Si se pulsa en `Issues`, se accede a una página en la que se muestra el listado
 
 ## Resolución de incidencias
 
+De entre todas las incidencias, se decide resolver las siguientes 4:
 
+![image](https://github.com/user-attachments/assets/d31bdc59-76e1-4613-9f0d-61d915b4a136)
+
+![image](https://github.com/user-attachments/assets/6bcaa62d-a999-4d21-a078-ddcca48a5e6d)
+
+![image](https://github.com/user-attachments/assets/27f8a0c1-46ae-4b20-9ee7-b8ff502056a0)
+
+![image](https://github.com/user-attachments/assets/b3ca1acb-b98b-4cee-b8ea-169bccc1b0be)
+
+Se puede observar que el esfuerzo estimado para resolver estas incidencias son 30 minutos, 6 minutos, 5 minutos y 5 minutos respectivamente. Por lo tanto, se establece en la tarea de Jira "SCM - JAVIER GONZÁLEZ BÉJAR" una estimación original de 46 minutos y se marca como `EN CURSO`.
+
+Para poder realizar los cambios oportunos en el código y reflejarlos en GitHub, se clona el repositorio remoto para trabajar en local. Una vez se resuelvan las incidencias en el repositorio local, se registrarán dichos cambios en el repositorio remoto.
+
+### Resolución de la primera incidencia
+
+*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+
+*  Para conocer dónde se encuentra el error, se pulsa en `Make sure this Django key gets revoked, changed, and removed from the code.` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/7b4d377d-4880-41f5-b7ec-ff363c5858a4)
+
+*  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/3ed4be02-fe52-4eea-8599-c4c1136bd966)
+
+*  Se abre el archivo `proyecto24-gc04\Django-api\NetflixContent\netflix_content\settings.py` del repositorio local.
+
+*  Se añade la importación de la biblioteca `os` con `import os`.
+
+*  Se sustituye `SECRET_KEY = "django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&"` por `os.environ["SECRET_KEY"]`.
+
+De este modo, se resuelve la incidencia que se daba porque se divulgaba la clave secreta de Django.
+
+A partir de ahora, se deberá configurar la variable de entorno `SECRET_KEY` antes de ejecutar el proyecto mediante el comando `export SECRET_KEY="django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&"` o añadiendo la línea `SECRET_KEY=django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&` en el archivo `.env`.
+
+### Resolución de la segunda incidencia
+
+*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+
+*  Para conocer dónde se encuentra el error, se pulsa en `Define a constant instead of duplicating this literal 'The brief summary or synopsis of the content.' 3 times.` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/5f7224a2-d54f-4777-aa54-91287be82531)
+
+*  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/fe24a833-4d14-4eaf-ba40-b21220d5b239)
+
+*  Se abre el archivo `Django-api/NetflixContent/content/migrations/0001_initial.py` del repositorio local.
