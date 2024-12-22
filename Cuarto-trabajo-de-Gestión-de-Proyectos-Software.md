@@ -673,7 +673,9 @@ Una vez resueltas las incidencias en el repositorio local, se registran las corr
 
 ![image](https://github.com/user-attachments/assets/7384de72-73dd-4b05-adeb-69d72a4e9374)
 
-Se obtiene la calidad del proyecto tras resolver las 4 incidencias accediendo a la pantalla principal del proyecto en SonarCloud a través del siguiente enlace https://sonarcloud.io/summary/overall?id=hpeacant_proyecto24-gc04&branch=main
+El análisis muestra un resultado "fallido" debido a que las nuevas líneas de código no alcanzan el umbral mínimo de cobertura en las pruebas. Sin embargo, al comparar las incidencias actuales con las anteriores, se observa que esta deficiencia no afecta de manera directa la funcionalidad mínima del sistema. Además, se destaca una mejora importante gracias a la resolución de una incidencia de seguridad y dos incidencias de mantenibilidad y una de fiabilidad. 
+
+Se puede obtener la calidad del proyecto tras las 4 incidencias resueltas anteriormente accediendo a la pantalla principal del proyecto en SonarCloud a través del siguiente enlace https://sonarcloud.io/summary/overall?id=hpeacant_proyecto24-gc04&branch=main
 
 ![image](https://github.com/user-attachments/assets/c4cc00ff-2007-4a48-9015-b63e97f2d142)
 
