@@ -57,52 +57,17 @@ Se añade la descripcion y se asigna a Alberto Fernández Palomo, ademas de aña
 
 *  Se pulsa en `Create project`.
 
-## Definición del flujo de trabajo
+## Configuracion SonarCloud en Github:
 
 *  Se accede a la página [https://github.com/alberfdez1523/proyecto24-gc04](https://github.com/alberfdez1523/proyecto24-gc04):
 
 ![Captura de pantalla 2024-12-22 125411](https://github.com/user-attachments/assets/5ed9e21e-f200-4b82-a9ea-f448bd9b8c8c)
 
-*  Se pulsa en `Add file` y en `Create new file` y se crean los siguientes archivos:
+*  Se pulsa en `Add file` y en `Create new file` y se crean el siguiente archivo:
 
-*  build.yml:
+*  sonar-project.properties:
 
-*  En `Name your file...` se introduce ".github/workflows/build.yml".
-
-*  Se introduce el siguiente contenido en este archivo:
-
-```
-name: Build
-on:
-  push:
-    branches:
-      - main
-  pull_request:
-    types: [opened, synchronize, reopened]
-jobs:
-  sonarqube:
-    name: SonarQube
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0  # Shallow clones should be disabled for a better relevancy of analysis
-      - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v4
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
-``` 
-
-*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana y se colocan los siguientes valores:
-
-![Captura de pantalla 2024-12-22 125537](https://github.com/user-attachments/assets/210a5a83-51d1-4b6c-9898-c13dd9476370)
-
-*  Se pulsa en `Commit changes`.
-
-*  build.yml:
-
-*  En `Name your file...` se introduce ".github/workflows/build.yml".
+*  En `Name your file...` se introduce "sonar-project.properties".
 
 *  Se introduce el siguiente contenido en este archivo:
 
@@ -124,7 +89,7 @@ sonar.organization=alberfdez1523
 
 *  Se pulsa en `Commit changes...` para acceder a la siguiente ventana y se colocan los siguientes valores:
 
-![Captura de pantalla 2024-12-22 125845](https://github.com/user-attachments/assets/d453833d-b9cb-422f-96c9-c083278a86c9)
+![Captura de pantalla 2024-12-22 125845](https://github.com/user-attachments/assets/8e2584a3-0494-48f0-9fcd-852108ba9c8a)
 
 *  Se pulsa en `Commit changes`.
 
@@ -134,23 +99,19 @@ Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.propertie
 
 ![Captura de pantalla 2024-12-22 130105](https://github.com/user-attachments/assets/9a931460-e479-44ac-95d7-2855cdbf376a)
 
-Si se pulsa en `Issues`, se accede a una página en la que se muestra el listado de incidencias existentes:
-
-![image](https://github.com/user-attachments/assets/f435fde9-846b-4a65-b18b-9481e57a68a4)
-
 ## Resolución de incidencias
 
 De entre todas las incidencias, se decide resolver las siguientes 4:
+![Captura de pantalla 2024-12-22 132203](https://github.com/user-attachments/assets/1e84c80e-e965-4751-94a2-9f72c280d41f)
 
-![image](https://github.com/user-attachments/assets/d31bdc59-76e1-4613-9f0d-61d915b4a136)
+![Captura de pantalla 2024-12-22 132951](https://github.com/user-attachments/assets/e6c4bf4c-3538-4f22-bd8e-b631af03250d)
 
-![image](https://github.com/user-attachments/assets/6bcaa62d-a999-4d21-a078-ddcca48a5e6d)
+![Captura de pantalla 2024-12-22 133222](https://github.com/user-attachments/assets/1db25ffb-b66c-4f5f-b2c3-118d00940719)
 
-![image](https://github.com/user-attachments/assets/27f8a0c1-46ae-4b20-9ee7-b8ff502056a0)
+![Captura de pantalla 2024-12-22 133630](https://github.com/user-attachments/assets/f80bfa07-202d-4193-9bca-687b6f7f5381)
 
-![image](https://github.com/user-attachments/assets/b3ca1acb-b98b-4cee-b8ea-169bccc1b0be)
 
-Se puede observar que el esfuerzo estimado para resolver estas incidencias son 30 minutos, 6 minutos, 5 minutos y 5 minutos respectivamente. Por lo tanto, se establece en la tarea de Jira "SCM - JAVIER GONZÁLEZ BÉJAR" una estimación original de 46 minutos y se marca como `EN CURSO`.
+Se puede observar que el esfuerzo estimado para resolver estas incidencias son 20 minutos en total. Por lo tanto, se establece en la tarea de Jira "SCM - ALBERTO FERNANDEZ PALOMO" una estimación original de 20 minutos y se marca como `EN CURSO`.
 
 Para poder realizar los cambios oportunos en el código y reflejarlos en GitHub, se clona el repositorio remoto para trabajar en local. Una vez se resuelvan las incidencias en el repositorio local, se registrarán dichos cambios en el repositorio remoto.
 
