@@ -119,176 +119,197 @@ Para poder realizar los cambios oportunos en el código y reflejarlos en GitHub,
 
 ![Captura de pantalla 2024-12-22 132203](https://github.com/user-attachments/assets/f9ea6229-aefe-4cd2-87aa-170167336032)
 
-*  Se accede a la página de la primera incidencia:
+*  Se accede a la página de la incidencia y comprobar donde se encuentra el error:
 
 ![Captura de pantalla 2024-12-22 132226](https://github.com/user-attachments/assets/e1e0df13-41e5-4697-85d1-0cb55ee93e1b)
 
-*  Para conocer dónde se encuentra el error, se pulsa en `Make sure this Django key gets revoked, changed, and removed from the code.` y se accede a la siguiente página:
+*  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
 
 ![Captura de pantalla 2024-12-22 132234](https://github.com/user-attachments/assets/b29e28d1-d426-4351-a607-860c6207a02c)
 
-
-
-
-*  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/3ed4be02-fe52-4eea-8599-c4c1136bd966)
-
 *  Se abre el archivo del repositorio local.
 
-*  Se añade la importación de la biblioteca `os` con `import os`.
-
-*  Se sustituye `SECRET_KEY = "django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&"` por `os.environ["SECRET_KEY"]`.
+*  Se elimina el fragmento con un solo hijo.
 
 La corrección se refleja en el siguiente bloque de código:
 
 ```
-from pathlib import Path
-import os
-
-# Build paths inside the project like this: BASE_DIR / "subdir".
-BASE_DIR = Path(__file__).resolve().parent.parent
-
-
-# Quick-start development settings - unsuitable for production
-# See https://docs.djangoproject.com/en/5.1/howto/deployment/checklist/
-
-# SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ.get("SECRET_KEY")
+  return (
+      <div
+        className="section section-image section-login"
+        style={{
+          backgroundImage: "url(https://media.glamour.es/photos/658ad05932ce8ba0a777a79b/4:3/w_3304,h_2478,c_limit/SERIES%20ANIMADAS%20A.jg)",
+          width: "100vw",
+          height: "100vh",
+        }}
+      >
+        <Container>
+          <Row>
+            <Col className="mx-auto" lg="4" md="6">
+              <Card className="card-register">
+                <h3 className="title mx-auto" style={{ fontWeight: "bold" }} >Bienvenido a Netflix</h3>
+                <Form className="register-form" onSubmit={handleSubmit}>
+                  <label style={{ fontWeight: "bold" }} >Email
+                  <InputGroup className="form-group-no-border">
+                    <InputGroupAddon addonType="prepend">
+                      <InputGroupText>
+                        <i className="nc-icon nc-email-85" />
+                      </InputGroupText>
+                    </InputGroupAddon>
+                    <Input
+                      placeholder="Email"
+                      type="email"
+                      name="email"
+                      value={formData.email}
+                      onChange={handleChange}
+                    />
+                  </InputGroup>
+                  </label>
+                  <label style={{ fontWeight: "bold" }} >Password</label>
+                  <InputGroup className="form-group-no-border">
+                    <InputGroupAddon addonType="prepend">
+                      <InputGroupText>
+                        <i className="nc-icon nc-key-25" />
+                      </InputGroupText>
+                    </InputGroupAddon>
+                    <Input
+                      placeholder="Password"
+                      type="password"
+                      name="password"
+                      value={formData.password}
+                      onChange={handleChange}
+                    />
+                  </InputGroup>
+                  {error && <p style={{ color: 'red' }}>{error}</p>}
+                  <Button
+                    block
+                    className="btn-round"
+                    color="danger"
+                    type="submit"
+                  >
+                    Login
+                  </Button>
+                  <Button
+                    block
+                    className="btn-round"
+                    color="info"
+                    onClick={() => navigate("/registro")}
+                  >
+                    Register
+                  </Button>
+                </Form>
+              </Card>
+            </Col>
+          </Row>
+        </Container>
+      </div>
+  );
 ```
 
-De este modo, se resuelve la incidencia que se daba porque se divulgaba la clave secreta de Django.
-
-A partir de ahora, se deberá configurar la variable de entorno `SECRET_KEY` antes de ejecutar el proyecto mediante el comando `export SECRET_KEY="django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&"` o añadiendo la línea `SECRET_KEY=django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&` en el archivo `.env`.
+De este modo, se resuelve la incidencia.
 
 ### Resolución de la segunda incidencia
 
-*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+![Captura de pantalla 2024-12-22 132951](https://github.com/user-attachments/assets/13195eb8-1cf5-4c43-bab2-c7cfb6528dc0)
 
-*  Para conocer dónde se encuentra el error, se pulsa en `Define a constant instead of duplicating this literal 'The brief summary or synopsis of the content.' 3 times.` y se accede a la siguiente página:
+*  Se accede a la página de la incidencia y comprobar donde se encuentra el error:
 
-![image](https://github.com/user-attachments/assets/5f7224a2-d54f-4777-aa54-91287be82531)
+![Captura de pantalla 2024-12-22 133003](https://github.com/user-attachments/assets/7f8c198a-b8c8-4764-856c-044b2b4ed723)
 
-*  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
+*  Se abre el archivo del repositorio local.
 
-![image](https://github.com/user-attachments/assets/fe24a833-4d14-4eaf-ba40-b21220d5b239)
-
-*  Se abre el archivo `Django-api/NetflixContent/content/migrations/0001_initial.py` del repositorio local.
-
-*  Se define la constante `CONTENT_DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'`.
-
-*  Se reemplaza la cadena `'The brief summary or synopsis of the content.'` por la constante `CONTENT_DESCRIPTION_HELP_TEXT` en el resto del código.
+*  Se elimina el comentario en el codigo css.
 
 La corrección se refleja en el siguiente bloque de código:
 
 ```
-# Generated by Django 5.1.3 on 2024-11-23 12:20
+    .stats{
+        display: inline-block;
+        color: $dark-gray;
+        font-size: $font-size-small;
+        margin-top: 6px;
 
-import django.core.validators
-import django.db.models.deletion
-from decimal import Decimal
-from django.db import migrations, models
-
-CONTENT_DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'
-
-class Migration(migrations.Migration):
-    ...
-    operations = [
-        ...
-        migrations.CreateModel(
-            name='Movie',
-            fields=[
-                ('description', models.TextField(help_text=CONTENT_DESCRIPTION_HELP_TEXT)),
-                ...
-            ]
-            ...
-        ),
-        migrations.CreateModel(
-            name='Series',
-            fields=[
-                ('description', models.TextField(help_text=CONTENT_DESCRIPTION_HELP_TEXT)),
-                ...
-            ]
-            ...
-        ),
-        migrations.CreateModel(
-            name='Episode',
-            fields=[
-                ('description', models.TextField(help_text=CONTENT_DESCRIPTION_HELP_TEXT)),
-                ...
-            ]
-            ...
-        ),
-    ]
+        i{
+            font-size: 16px;
+            position: relative;
+            text-align: center;
+            top: 1px;
+            margin-left: 5px;
+            margin-top: -1px;
+            opacity: .6;
+        }
+    }
 ```
 
-De este modo, se resuelve la incidencia que se daba porque se duplicaba la cadena `'The brief summary or synopsis of the content.'` a lo largo del código autogenerado por Django.
+De este modo, se resuelve la incidencia.
 
 ### Resolución de la tercera incidencia
 
-*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+![Captura de pantalla 2024-12-22 133222](https://github.com/user-attachments/assets/17aa8d68-ac77-4515-a4e2-c5f590fcc79d)
 
-*  Para conocer dónde se encuentra el error, se pulsa en `Remove this "null=True" flag.` y se accede a la siguiente página:
+*  Se accede a la página de la incidencia y comprobar donde se encuentra el error:
 
-![image](https://github.com/user-attachments/assets/a42946d2-19d1-46eb-ace4-b3a11ccf7b88)
+![Captura de pantalla 2024-12-22 133240](https://github.com/user-attachments/assets/282b815c-2182-470f-9b24-01f54d8ed5f0)
 
 *  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/6d4489ff-95aa-4e5e-8041-d455f53c081f)
+![Captura de pantalla 2024-12-22 133248](https://github.com/user-attachments/assets/30426ad3-034f-47db-8339-0da394bf20d7)
 
-*  Se abre el archivo `Django-api/NetflixUsers/users/models.py` del repositorio local.
+*  Se abre el archivo del repositorio local.
 
-*  En el atributo `favorite_genre_ids` del modelo `User` se elimina `null=True`.
+*  Se procede a incluir el `inputGroup` dentro del `label`.
 
 La corrección se refleja en el siguiente bloque de código:
 
 ```
-class User(models.Model):
-    ...
-    favorite_genre_ids = models.TextField(
-        blank=True,
-        help_text=(
-            "The ids for the user's favorite genres; "
-            "may be null if no genres are defined."
-        )
-    )
+                   <label style={{ fontWeight: "bold" }} >Email
+                  <InputGroup className="form-group-no-border">
+                    <InputGroupAddon addonType="prepend">
+                      <InputGroupText>
+                        <i className="nc-icon nc-email-85" />
+                      </InputGroupText>
+                    </InputGroupAddon>
+                    <Input
+                      placeholder="Email"
+                      type="email"
+                      name="email"
+                      value={formData.email}
+                      onChange={handleChange}
+                    />
+                  </InputGroup>
+                  </label>
 ```
 
-De este modo, se resuelve la incidencia que se daba porque se usaba `null=True` en un `TextField` de la clase `Model` de Django.
+De este modo, se resuelve la incidencia.
 
 ### Resolución de la cuarta incidencia
 
-*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+![Captura de pantalla 2024-12-22 133630](https://github.com/user-attachments/assets/4633e169-a3d5-4783-8ece-dd7c60da9ed7)
 
-*  Para conocer dónde se encuentra el error, se pulsa en `Rename this variable; it shadows a builtin.` y se accede a la siguiente página:
+*  Se accede a la página de la incidencia y comprobar donde se encuentra el error:
 
-![image](https://github.com/user-attachments/assets/645aabc6-58d4-42bf-b04f-0153ff6af27f)
+![Captura de pantalla 2024-12-22 133643](https://github.com/user-attachments/assets/ec330fe5-c6aa-4e2d-acb7-accd9e199096)
 
-*  Para conocer por qué se da el error, se pulsa en `Why` y se accede a la siguiente página:
+*  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/429337d6-d10e-4a09-9a1e-f59be66c5951)
+![Captura de pantalla 2024-12-22 133652](https://github.com/user-attachments/assets/03bb1ebd-75a8-438f-bf01-eb039a4c87d8)
 
-*  Se abre el archivo `Django-api/NetflixUsers/users/views.py` del repositorio local.
+*  Se abre el archivo del repositorio local.
 
-*  En la función `destroy` de la clase `UserViewSet` se renombra la variable `id` para que pase a llamarse `user_id`:
+*  Se modifica el codigo en el objeto user con un ? para la comprobación del if.
 
 La corrección se refleja en el siguiente bloque de código:
 
 ```
-    def destroy(self, request, *args, **kwargs):
-        user_id = self.get_object().id
-        url = f"{WATCHED_EPISODES_URL}?user_id={user_id}"
-        destroy_related_watched_contents(
-            "Episode", "Episodes", "episode_id", url
-        )
-        url = f"{WATCHED_MOVIES_URL}?user_id={user_id}"
-        destroy_related_watched_contents("Movie", "Movies", "movie_id", url)
-        url = f"{WATCHED_SERIES_URL}?user_id={user_id}"
-        destroy_related_watched_contents("Series", "Series", "series_id", url)
-        return super().destroy(request, *args, **kwargs)
+    if (user?.admin) {
+      setIsAdmin(true);
+    } else {
+      console.log("User is not admin or user data is not available");
+    }
 ```
 
-De este modo, se resuelve la incidencia que se daba porque la variable integrada `id` era ocultada por una variable local con el mismo nombre.
+De este modo, se resuelve la incidencia.
+
 
 ## Ejecución del análisis del proyecto con las incidencias resueltas
 
@@ -296,14 +317,16 @@ Una vez resueltas las incidencias en el repositorio local, se registran las corr
 
 ![image](https://github.com/user-attachments/assets/e7352f7d-124a-4eb8-9644-f9d0583bf033)
 
-Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
+Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=alberfdez1523_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=alberfdez1523_proyecto24-gc04&branch=main):
 
 ![image](https://github.com/user-attachments/assets/a07e84e5-089d-42d8-bbc6-5f668743a061)
+![Captura de pantalla 2024-12-22 132848](https://github.com/user-attachments/assets/a8dc682b-4f9e-4404-99cf-a5c791a1eab3)
+![Captura de pantalla 2024-12-22 133504](https://github.com/user-attachments/assets/bef95155-814e-436c-94f7-40083c5eec82)
+![Captura de pantalla 2024-12-22 133511](https://github.com/user-attachments/assets/6ebcd4e4-9f97-48f7-81ed-93320a96e46d)
+![Captura de pantalla 2024-12-22 133908](https://github.com/user-attachments/assets/0be31706-d940-4363-b5a7-4d5669c692e6)
 
-Como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, se ha producido una mejora debido a la resolución de una incidencia de seguridad y 3 incidencias de mantenibilidad.
 
-Si se pulsa en `Activity`, se puede observar la siguiente gráfica reflejando un descenso de las incidencias de 199 a 195:
+Como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, se ha producido una mejora debido a la resolución de las 3 incidencias de Maintainability y 1 de Reliability.
 
-![image](https://github.com/user-attachments/assets/21c4cef2-9675-4b1e-a072-446296ed2f02)
 
-Finalmente, se registra en la tarea de Jira "SCM - JAVIER GONZÁLEZ BÉJAR" el tiempo empleado y la fecha de inicio de esta y se marca como `FINALIZADA`.
+Finalmente, se registra en la tarea de Jira "SCM - ALBERTO FERNÁNDEZ PALOMO" el tiempo empleado y la fecha de inicio de esta y se marca como `FINALIZADA`.
