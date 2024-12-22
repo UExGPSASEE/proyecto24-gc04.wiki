@@ -1151,3 +1151,188 @@ Posteriormente en la página principal de SonarQube se pulsa en `Analyze a new p
 
 *  Posteriormente, en github, se pulsa sobre `Settings > Secrets > Actions`
 
+![image](https://github.com/user-attachments/assets/0c54bce9-11e4-40f7-b499-97346d1013bf)
+
+*  Se pulsa en `New repository secret`
+
+![image](https://github.com/user-attachments/assets/38855db2-6fc2-4ca0-9d85-560c59b68bb0)
+
+*  Se introduce en `Name` el nombre `SONAR_TOKEN`, en `Secret` el valor del token que se indica en la página de SonarCloud.
+ y se pulsa en `Add secret` para añadir el valor del token como un secreto del repositorio.
+
+![image](https://github.com/user-attachments/assets/05bfa736-b3c2-43f8-a07d-6e96e2a621ca)
+
+*  Se vuelve a la página de SonarCloud.
+
+*  Se selecciona `Other (for JS, TS, Go, Python, PHP, ...)` y `Windows`
+
+![image](https://github.com/user-attachments/assets/ef628eec-7559-403c-8e7f-160c966a2b09)
+![image](https://github.com/user-attachments/assets/5fb86b1a-13d4-48de-bf3e-061cee96d583)
+![image](https://github.com/user-attachments/assets/5cfb9af1-10f9-44d8-9c6f-85c388fa4c87)
+
+
+## Definición del flujo de trabajo
+
+*  Se accede a la página [https://github.com/semolanog/proyecto24-gc04-sonarcloud](https://github.com/semolanog/proyecto24-gc04-sonarcloud):
+
+*  Se pulsa en `Add file` y en `Create new file`
+
+*  En `Name your file...` se introduce ".github/workflows/build.yml".
+
+*  Se introduce el siguiente contenido en este archivo:
+
+![image](https://github.com/user-attachments/assets/f6fa90d9-579c-4a27-9a71-2273b5bea897)
+
+*  Se pulsa en `Commit changes...` y se introduce "GC04-344 Creation of .github/workflows/build.yml".
+
+![image](https://github.com/user-attachments/assets/056b61e2-8586-40f9-a5f8-fce219b94e9c)
+
+*  Se marca la opción `Commit directly to the main branch` y se pulsa en `Commit changes`
+
+## Configuración de los detalles del análisis
+
+*  Se accede a la página [https://github.com/semolanog/proyecto24-gc04-sonarcloud](https://github.com/semolanog/proyecto24-gc04-sonarcloud):
+
+*  Se pulsa en `Add file` y en `Create new file`, en `Name your file...` se introduce "sonar-project.properties" y posteriormente se introduce este contenido al archivo:
+
+![image](https://github.com/user-attachments/assets/c80fe2a4-404c-4c9b-b560-f9cd0f487284)
+
+*  Se pulsa en `Commit changes...`, en `Commit message` se introduce "GC04-344 Creation of sonar-project.properties" y se marca la opción `Commit directly to the main branch`.
+
+![image](https://github.com/user-attachments/assets/0739d5c1-7899-459d-896c-8494c6564db8)
+
+*  Se pulsa en `Commit changes`.
+
+## Ejecución del primer análisis del proyecto
+
+Al agregar los archivos .github/workflows/build.yml y sonar-project.properties, se verifica que SonarCloud ejecuta automáticamente un análisis inicial. Una vez finalizado, se puede consultar la calidad del proyecto antes de realizar modificaciones accediendo a la siguiente URL:
+https://sonarcloud.io/summary/overall?id=semolanog_proyecto24-gc04-sonarcloud&branch=main
+
+![image](https://github.com/user-attachments/assets/50766090-0626-4f61-b51b-9510bdee12f4)
+
+En Issues, se accede a una página en la que se muestra el listado de incidencias existentes:
+
+![image](https://github.com/user-attachments/assets/25dbc051-5e81-44ff-a6d3-e22323b4fe04)
+
+## Resolución de incidencias
+
+De entre todas las incidencias, se decide resolver las siguientes 4:
+
+![image](https://github.com/user-attachments/assets/08c7aeab-698a-4524-b9c5-1583096ba44d)
+
+![image](https://github.com/user-attachments/assets/ed6af5f5-b9b3-4954-bbbd-7cd857ec1672)
+
+![image](https://github.com/user-attachments/assets/fc61bed1-1044-4776-abf5-425ef0699f65)
+
+![image](https://github.com/user-attachments/assets/19a52f43-ae60-4dd6-913b-21bbbda2aa8f)
+
+Se puede observar que el esfuerzo estimado para resolver estas incidencias son 30 minutos, 6 minutos, 1 minutos y 1 minutos respectivamente. Por lo tanto, se establece en la tarea de Jira "SCM – Sergio Molano García" una estimación original de 38 minutos y se marca como EN CURSO.
+
+Para poder realizar los cambios oportunos en el código y reflejarlos en GitHub, se clona el repositorio remoto en Visual Studio Code para trabajar en local. Una vez se resuelvan las incidencias en el repositorio local, se registrarán dichos cambios en el repositorio remoto mediante push.
+
+### Resolución de la primera incidencia
+
+*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+
+![image](https://github.com/user-attachments/assets/36b8de43-f74f-4d49-ae89-1a79aaf6185d)
+
+*  Se abre el archivo `proyecto24-gc04-sonarcloud\Django-api\NetflixContent\netflix_content\settings.py` del repositorio local en Visual Studio Code.
+
+*  Se añade la importación de la biblioteca `os` con `import os`.
+
+*  Se sustituye `SECRET_KEY = "django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&"` por `os.environ["SECRET_KEY"]`.
+
+La corrección se refleja en el siguiente bloque de código:
+
+![image](https://github.com/user-attachments/assets/f6ef2337-42b5-4f55-af34-1204802a6bdc)
+
+De este modo, se resuelve la incidencia ya que esta se producia porque se divulgaba la clave secreta de Django.
+
+En adelante, será necesario configurar la variable de entorno SECRET_KEY antes de iniciar el proyecto. Esto puede hacerse ejecutando el comando:
+`export SECRET_KEY="django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&"`
+o agregando la siguiente línea al archivo .env: `SECRET_KEY=django-insecure-0lm3&9_ae724ct_q4513(!aj3csm&f8+9cz_369q6i6a@@zp_&`
+
+### Resolución de la segunda incidencia
+
+*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+
+*  Define a constant instead of duplicating this literal 'The brief summary or synopsis of the content.' 3 times.
+
+![image](https://github.com/user-attachments/assets/39561b05-3ba8-424f-9ee0-7a8a218121f3)
+
+*  Se abre el archivo `Django-api/NetflixContent/content/migrations/0001_initial.py` del repositorio local.
+
+*  Se define la constante `CONTENT_DESCRIPTION_HELP_TEXT = 'The brief summary or synopsis of the content.'`.
+
+![image](https://github.com/user-attachments/assets/9d389e04-7f42-400b-a171-37df74df4e8d)
+
+*  Se reemplaza la cadena `'The brief summary or synopsis of the content.'` por la constante `CONTENT_DESCRIPTION_HELP_TEXT` en el resto del código.
+
+![image](https://github.com/user-attachments/assets/c858c958-1ddc-4ea5-af61-1d5ce30a2cdf)
+
+De este modo, se resuelve la incidencia que se daba porque se duplicaba la cadena `'The brief summary or synopsis of the content.'` a lo largo del código autogenerado por Django.
+
+### Resolución de la tercera incidencia
+
+*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+
+*  `Unexpected duplicate selector ".btn-group.select", first used at line 160`
+
+![image](https://github.com/user-attachments/assets/22b3b69d-ac37-4d9f-ad3d-247422a12868)
+
+*  Se abre el archivo `front.react/src/assets/scss/paper-kit/_buttons.scss` del repositorio local en visual.
+
+*  Había el siguiente código
+![image](https://github.com/user-attachments/assets/ca5789cf-7f9c-4a8a-b223-2bb68f817a4f)
+![image](https://github.com/user-attachments/assets/d269c43a-3b7c-4dfd-9861-59e82efd3a44)
+
+*  Se debe unir el código y quedaría:
+
+![image](https://github.com/user-attachments/assets/5eb91c34-f975-4ae4-8e0a-3d202bed3c41)
+
+De este modo, se resuelve la incidencia que se daba .btn-group.select estaba repetido.
+
+### Resolución de la cuarta incidencia
+
+*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+
+*  'react' imported multiple times.`
+
+![image](https://github.com/user-attachments/assets/15cbac44-747a-427e-ba14-45844d21078d)
+
+*  Se abre el archivo `front-react/src/views/pages/Registro.js` en el repositorio local en Visual Studio Code.
+
+El problema se encuentra aquí:
+
+![image](https://github.com/user-attachments/assets/ec648e62-c182-415f-98e1-bfcdd8d09645)
+
+ocurre porque se esta importando useEffect y useState desde 'react' en dos líneas diferentes, lo que es innecesario.
+
+Para solucionarlo se va a fusionar en una sola línea para cumplir con las mejores prácticas de código.
+
+![image](https://github.com/user-attachments/assets/793d62ba-070a-46cc-b1c5-211c29e62eab)
+
+Tras realizar estas 4 mejoras del proyecto, se procede a realizar un commit y un push al repositorio remoto.
+
+`git add .`
+
+`git commit -m "GC04-343 - SCM - SERGIO MOLANO GARCÍA commit"`
+
+`git push -u`
+
+
+## Ejecución del análisis del proyecto con las incidencias resueltas
+
+Tras solucionar las incidencias y hacer los correspondientes pasos para llevar los cambios al repositorio remoto, produce automáticamente la ejecución del análisis en SonarCloud.
+
+![image](https://github.com/user-attachments/assets/3725283c-7294-42da-95fd-e93624d214db)
+
+Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/new_code?id=semolanog_proyecto24-gc04-sonarcloud&branch=main](https://sonarcloud.io/summary/new_code?id=semolanog_proyecto24-gc04-sonarcloud&branch=main):
+
+![image](https://github.com/user-attachments/assets/2bc6c005-392b-4b22-adeb-91f1ced784f6)
+
+El análisis refleja un estado "fallido" debido a que el porcentaje de cobertura de pruebas para las nuevas líneas de código no alcanza el umbral del 80%. Esto ocurre porque las líneas añadidas no están respaldadas por pruebas unitarias. No obstante, al comparar las incidencias actuales con las anteriores, se observa que esta falta de cobertura no compromete la funcionalidad principal del código. Además, se ha logrado una mejora significativa al resolver una incidencia de seguridad y tres incidencias relacionadas con la mantenibilidad.
+
+Si se pulsa en `Activity`, se puede observar la siguiente gráfica reflejando un descenso de las incidencias
+
+Finalmente, se registra en la tarea de Jira "SCM - Sergio Molano García" el tiempo empleado y la fecha de inicio de esta y se marca como `FINALIZADA`.
