@@ -1055,3 +1055,99 @@ Como se puede observar al comparar las incidencias actuales con las incidencias 
 El análisis muestra un estado "fallido" debido a que el umbral de cobertura de pruebas para las nuevas líneas de código no alcanza el 80%. Esta situación se da porque las nuevas líneas de código no están cubiertas por pruebas unitarias. Sin embargo, como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, esta falta de cobertura no afecta directamente a la funcionalidad básica del código y se ha producido una mejora debido a la resolución de las 4 incidencias.
 
 Finalmente, se registra en la tarea de Jira "SCM - ALBERTO FERNÁNDEZ PALOMO" el tiempo empleado y la fecha de inicio de esta y se marca como `FINALIZADA`.
+
+# Proceso seguido por Sergio Molano García
+
+## Preparación del proyecto individual
+
+*  En primer lugar, se accede a la página principal este repositorio:
+
+![image](https://github.com/user-attachments/assets/a4316d0f-d602-43b0-a7c4-c91615d16d6b)
+
+*  Se pulsa en `Fork` para hacer una copia del proyecto.
+
+![image](https://github.com/user-attachments/assets/aeac5a59-e06c-4693-9130-a0a3f1da7ae4)
+
+*  Se dejan los valores como vienen establecidos por defecto y se pulsa en `Create fork`
+
+
+## Gestión del progreso del mantenimiento
+
+Se ha creado una incidencia épica en Jira con el título "Source code maintenance". El objetivo principal de esta tarea es llevar a cabo un análisis exhaustivo del código actual utilizando SonarCloud, identificar los problemas críticos existentes y aplicar las correcciones necesarias para optimizar la calidad del software. A la incidencia se le han añadido las etiquetas MAINTENANCE y SONARCLOUD para facilitar su categorización y seguimiento.
+
+![image](https://github.com/user-attachments/assets/9fd64a42-60ad-474f-8e90-75ffe959ea9e)
+
+*  Se añade una incidencia secundaria dentro de esta.
+
+*  Se la titula como "SCM - Sergio Molano García".
+
+*  Se le añade una descripción, especificando que se trata de la parte correspondiente a Sergio Molano García.
+
+*  Se le asigna a Sergio Molano García
+
+*  Se le asignan las etiquetas `MAINTENANCE` y `SONARCLOUD`.
+
+![image](https://github.com/user-attachments/assets/b03257c5-b47f-4211-8425-b5634f2c43a2)
+
+## Importación del proyecto en SonarCloud
+
+*  Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
+
+![image](https://github.com/user-attachments/assets/f20a052b-6597-4240-9d70-4f4749ecf2a6)
+
+*  Se pulsa en `Log in` 
+
+![image](https://github.com/user-attachments/assets/2097f9ae-f15e-46cd-90e6-0f1e9e019036)
+
+*  Se pulsa en `GITHUB` y en Authorize SonarQubeCloud
+
+![image](https://github.com/user-attachments/assets/2d725dae-250a-4ca7-918d-fc07ba7024c0)
+
+*  Se pulsa en `Import an organization` y Se pulsa en Semolanog
+
+*  Se marca la opción `Only select repositories`.
+
+*  Se pulsa en `Select repositories`.
+
+*  Se selecciona `semolanog/proyecto24-gc04-sonarcloud`:
+
+![image](https://github.com/user-attachments/assets/8a801c90-9c1b-4063-85c1-670b466cd419)
+
+*  Se dejan los campos `Name` y `Key` como vienen por defecto y se selecciona el plan gratuito, finalmente se pulsa en `Create Organization`
+
+*  En `Choose a plan`, se pulsa en `Select Free`:
+
+Posteriormente en la página principal de SonarQube se pulsa en `Analyze a new project`
+
+![image](https://github.com/user-attachments/assets/4d322dab-3f5e-41bc-bbc2-8c1ef7daad20)
+
+*  Se marca el proyecto `proyecto24-gc04-sonarcloud`y se crea el proyecto, por último se pulsa en Set Up
+
+![image](https://github.com/user-attachments/assets/ccd50853-050b-4c61-ad0f-286334498648)
+
+*  Se marca la opción `Previous version`.
+
+![image](https://github.com/user-attachments/assets/8a9eea6c-8ca4-44c5-964e-679a8f86536b)
+
+*  Se pulsa en `Create project`.
+
+## Configuración del método de análisis del proyecto
+
+*  Se accede a la página [https://sonarcloud.io/project/overview?id=semolanog_proyecto24-gc04-sonarcloud](https://sonarcloud.io/project/overview?id=semolanog_proyecto24-gc04-sonarcloud):
+
+![image](https://github.com/user-attachments/assets/6a03f239-9039-4bb5-be1e-deae78e5c5c6)
+
+*  Se deja el cursor sobre `⚙️`, se pulsa en `Analysis Method`:
+
+![image](https://github.com/user-attachments/assets/bab6c87d-cb30-4a38-94e7-aa33a56c2910)
+
+*  Se pulsa en `With GitHub Actions` y se accede a la siguiente página:
+
+![image](https://github.com/user-attachments/assets/a7d88f24-e6a6-4166-8a97-4364e5bee2cd)
+
+*  Se desmarca la opción `Switch off Automatic Analysis`.
+
+![image](https://github.com/user-attachments/assets/dbb6ec9a-ca01-4a5c-80e0-77c5a5d90aad)
+
+*  Posteriormente, en github, se pulsa sobre `Settings > Secrets > Actions`
+
