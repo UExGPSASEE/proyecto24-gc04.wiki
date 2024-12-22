@@ -117,17 +117,24 @@ Para poder realizar los cambios oportunos en el código y reflejarlos en GitHub,
 
 ### Resolución de la primera incidencia
 
-*  Se accede a la página en la que se muestra el listado de incidencias existentes.
+![Captura de pantalla 2024-12-22 132203](https://github.com/user-attachments/assets/f9ea6229-aefe-4cd2-87aa-170167336032)
+
+*  Se accede a la página de la primera incidencia:
+
+![Captura de pantalla 2024-12-22 132226](https://github.com/user-attachments/assets/e1e0df13-41e5-4697-85d1-0cb55ee93e1b)
 
 *  Para conocer dónde se encuentra el error, se pulsa en `Make sure this Django key gets revoked, changed, and removed from the code.` y se accede a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/7b4d377d-4880-41f5-b7ec-ff363c5858a4)
+![Captura de pantalla 2024-12-22 132234](https://github.com/user-attachments/assets/b29e28d1-d426-4351-a607-860c6207a02c)
+
+
+
 
 *  Para conocer cómo se resuelve el error, se pulsa en `How` y se accede a la siguiente página:
 
 ![image](https://github.com/user-attachments/assets/3ed4be02-fe52-4eea-8599-c4c1136bd966)
 
-*  Se abre el archivo `proyecto24-gc04\Django-api\NetflixContent\netflix_content\settings.py` del repositorio local.
+*  Se abre el archivo del repositorio local.
 
 *  Se añade la importación de la biblioteca `os` con `import os`.
 
