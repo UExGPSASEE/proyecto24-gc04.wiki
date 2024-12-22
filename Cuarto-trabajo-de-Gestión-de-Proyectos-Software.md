@@ -433,7 +433,7 @@ Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias
 
 ![image](https://github.com/user-attachments/assets/a07e84e5-089d-42d8-bbc6-5f668743a061)
 
-Como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, se ha producido una mejora debido a la resolución de una incidencia de seguridad y 3 incidencias de mantenibilidad.
+El análisis muestra un estado "fallido" debido a que el umbral de cobertura de pruebas para las nuevas líneas de código no alcanza el 80%. Esta situación se da porque las nuevas líneas de código no están cubiertas por pruebas unitarias. Sin embargo, como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, esta falta de cobertura no afecta directamente a la funcionalidad básica del código y se ha producido una mejora debido a la resolución de una incidencia de seguridad y 3 incidencias de mantenibilidad.
 
 Si se pulsa en `Activity`, se puede observar la siguiente gráfica reflejando un descenso de las incidencias de 199 a 195:
 
