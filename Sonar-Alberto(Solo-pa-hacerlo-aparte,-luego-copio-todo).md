@@ -139,7 +139,7 @@ jobs:
 
 Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se ejecuta automáticamente el primer análisis. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio:
 
-![Captura de pantalla 2024-12-22 130105](https://github.com/user-attachments/assets/9a931460-e479-44ac-95d7-2855cdbf376a)
+![Captura de pantalla 2024-12-22 130105](https://github.com/user-attachments/assets/74a00644-6d57-47ca-9ef3-11abdb228031)
 
 ## Resolución de incidencias
 
@@ -357,14 +357,14 @@ De este modo, se resuelve la incidencia.
 
 Una vez resueltas las incidencias en el repositorio local, se registran las correcciones realizadas en el repositorio remoto y entonces tiene lugar la ejecución automática del análisis en SonarCloud:
 
-![image](https://github.com/user-attachments/assets/e7352f7d-124a-4eb8-9644-f9d0583bf033)
+![Captura de pantalla 2024-12-22 133949](https://github.com/user-attachments/assets/2dd0c1ba-e579-4b0c-9e61-d80f2844af85)
 
 Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=alberfdez1523_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=alberfdez1523_proyecto24-gc04&branch=main):
 
 ![Captura de pantalla 2024-12-22 132848](https://github.com/user-attachments/assets/a8dc682b-4f9e-4404-99cf-a5c791a1eab3)
-![Captura de pantalla 2024-12-22 133504](https://github.com/user-attachments/assets/bef95155-814e-436c-94f7-40083c5eec82)
-![Captura de pantalla 2024-12-22 133511](https://github.com/user-attachments/assets/6ebcd4e4-9f97-48f7-81ed-93320a96e46d)
-![Captura de pantalla 2024-12-22 133908](https://github.com/user-attachments/assets/0be31706-d940-4363-b5a7-4d5669c692e6)
+![Captura de pantalla 2024-12-22 133504](https://github.com/user-attachments/assets/06463175-4c65-4ec6-acc0-76ace091a1d2)
+![Captura de pantalla 2024-12-22 133511](https://github.com/user-attachments/assets/f0a5abe8-2f32-46bb-b152-870d3e3cab0c)
+![Captura de pantalla 2024-12-22 133908](https://github.com/user-attachments/assets/6c7fc4a5-7b19-4bed-9a1d-2b91a51eb066)
 
 Como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, se ha producido una mejora debido a la resolución de las 3 incidencias de Maintainability y 1 de Reliability.
 
