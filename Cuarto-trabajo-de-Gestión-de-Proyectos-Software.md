@@ -1283,6 +1283,7 @@ De este modo, se resuelve la incidencia que se daba porque se duplicaba la caden
 *  Se abre el archivo `front.react/src/assets/scss/paper-kit/_buttons.scss` del repositorio local en visual.
 
 *  Había el siguiente código
+
 ![image](https://github.com/user-attachments/assets/ca5789cf-7f9c-4a8a-b223-2bb68f817a4f)
 
 ![image](https://github.com/user-attachments/assets/d269c43a-3b7c-4dfd-9861-59e82efd3a44)
