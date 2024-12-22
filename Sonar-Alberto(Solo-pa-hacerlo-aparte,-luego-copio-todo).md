@@ -57,13 +57,20 @@ Se añade la descripcion y se asigna a Alberto Fernández Palomo, ademas de aña
 
 *  Se pulsa en `Create project`.
 
-## Configuracion SonarCloud en Github:
+## Configuracion SonarCloud en Github Actions:
+*  Para usar Github Actions se procede a la configuracion de el Analyse Method en SonarCloud y se seleccion Github Actions.
+
+*  Posteriormente se siguen los siguientes pasos:
+
+![Captura de pantalla 2024-12-22 174427](https://github.com/user-attachments/assets/d5c717c8-6fbc-4fdc-877a-f2becc90d08f)
+
+![image](https://github.com/user-attachments/assets/f066f11a-a842-408d-8df0-b40b06e8c86a)
 
 *  Se accede a la página [https://github.com/alberfdez1523/proyecto24-gc04](https://github.com/alberfdez1523/proyecto24-gc04):
 
 ![Captura de pantalla 2024-12-22 125411](https://github.com/user-attachments/assets/5ed9e21e-f200-4b82-a9ea-f448bd9b8c8c)
 
-*  Se pulsa en `Add file` y en `Create new file` y se crean el siguiente archivo:
+*  Se pulsa en `Add file` y en `Create new file` y se crean los siguientes archivos:
 
 *  sonar-project.properties:
 
@@ -90,6 +97,41 @@ sonar.organization=alberfdez1523
 *  Se pulsa en `Commit changes...` para acceder a la siguiente ventana y se colocan los siguientes valores:
 
 ![Captura de pantalla 2024-12-22 125845](https://github.com/user-attachments/assets/8e2584a3-0494-48f0-9fcd-852108ba9c8a)
+
+*  Se pulsa en `Commit changes`.
+
+*  build.yml:
+
+*  En `Name your file...` se introduce ".github/workflows/build.yml".
+
+*  Se introduce el siguiente contenido en este archivo:
+
+```
+name: Build
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened]
+jobs:
+  sonarqube:
+    name: SonarQube
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # Shallow clones should be disabled for a better relevancy of analysis
+      - name: SonarQube Scan
+        uses: SonarSource/sonarqube-scan-action@v4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # Needed to get PR information, if any
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+``` 
+
+*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana y se colocan los siguientes valores:
+
+![Captura de pantalla 2024-12-22 125537](https://github.com/user-attachments/assets/4e13b2c4-fc00-4899-b3d0-72ce8fec969a)
 
 *  Se pulsa en `Commit changes`.
 
@@ -319,14 +361,13 @@ Una vez resueltas las incidencias en el repositorio local, se registran las corr
 
 Al finalizar, se obtiene la calidad del proyecto tras resolver las 4 incidencias al acceder a [https://sonarcloud.io/summary/overall?id=alberfdez1523_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=alberfdez1523_proyecto24-gc04&branch=main):
 
-![image](https://github.com/user-attachments/assets/a07e84e5-089d-42d8-bbc6-5f668743a061)
 ![Captura de pantalla 2024-12-22 132848](https://github.com/user-attachments/assets/a8dc682b-4f9e-4404-99cf-a5c791a1eab3)
 ![Captura de pantalla 2024-12-22 133504](https://github.com/user-attachments/assets/bef95155-814e-436c-94f7-40083c5eec82)
 ![Captura de pantalla 2024-12-22 133511](https://github.com/user-attachments/assets/6ebcd4e4-9f97-48f7-81ed-93320a96e46d)
 ![Captura de pantalla 2024-12-22 133908](https://github.com/user-attachments/assets/0be31706-d940-4363-b5a7-4d5669c692e6)
 
-
 Como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, se ha producido una mejora debido a la resolución de las 3 incidencias de Maintainability y 1 de Reliability.
 
+El análisis muestra un estado "fallido" debido a que el umbral de cobertura de pruebas para las nuevas líneas de código no alcanza el 80%. Esta situación se da porque las nuevas líneas de código no están cubiertas por pruebas unitarias. Sin embargo, como se puede observar al comparar las incidencias actuales con las incidencias que existían anteriormente, esta falta de cobertura no afecta directamente a la funcionalidad básica del código y se ha producido una mejora debido a la resolución de las 4 incidencias.
 
 Finalmente, se registra en la tarea de Jira "SCM - ALBERTO FERNÁNDEZ PALOMO" el tiempo empleado y la fecha de inicio de esta y se marca como `FINALIZADA`.
