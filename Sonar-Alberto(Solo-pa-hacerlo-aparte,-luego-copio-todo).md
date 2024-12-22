@@ -1,156 +1,71 @@
-# Proceso seguido por Javier González Béjar
+# Proceso seguido por Alberto Fernandez Palomo
 
 ## Preparación del proyecto individual
 
-*  Se accede a la página principal este repositorio:
+*  Accedemos al repositorio:
 
-![image](https://github.com/user-attachments/assets/775c9a01-4ad4-4c6b-ae09-5ae90fefc940)
+![Captura de pantalla 2024-12-22 122824](https://github.com/user-attachments/assets/0caa2249-45d2-466c-a30d-fe5f245ba7e3)
 
-*  Se pulsa en `Fork` para acceder a la siguiente página:
+*  Se pulsa en `Fork` para crear la copia individual y se deja todo por defecto:
 
-![image](https://github.com/user-attachments/assets/f3dcc42d-a0f1-4525-bfce-17ed1e2ffbd6)
-
-*  Se dejan los valores como vienen establecidos por defecto.
-
-*  Se pulsa en `Create fork` para crear la copia individual y acceder a ella:
-
-![image](https://github.com/user-attachments/assets/75eb440d-8676-48a1-abd6-c48bdd1266eb)
+![Captura de pantalla 2024-12-22 122926](https://github.com/user-attachments/assets/f7fb7fa5-3db2-45e7-a84e-aa1b5e505b03)
 
 ## Gestión del progreso del mantenimiento
 
 Para gestionar el progreso del mantenimiento del código fuente, se ha creado una incidencia épica en Jira con el nombre "Source code maintenance", a la cual se le ha añadido una descripción indicando que su objetivo es el de realizar un análisis del código existente utilizando SonarCloud, identificar problemas críticos y aplicar correcciones para mejorar la calidad del software. Además, se le han asignado las etiquetas `MAINTENANCE` y `SONARCLOUD`.
 
-![image](https://github.com/user-attachments/assets/68525f76-5e54-47fc-9c21-b0225f4ffc30)
+Posteriormente, se añade una incidencia secundaria dentro de esta y se nombra "SCM - ALBERTO FERNÁNDEZ PALOMO".
+Se añade la descripcion y se asigna a Alberto Fernández Palomo, ademas de añadir las etiquetas `MAINTENANCE` y `SONARCLOUD`.
 
-*  Se añade una incidencia secundaria dentro de esta.
-
-*  Se la titula como "SCM - JAVIER GONZÁLEZ BÉJAR".
-
-*  Se accede a la nueva incidencia.
-
-*  Se le añade una descripción, especificando que se trata de la parte correspondiente a Javier González Béjar.
-
-*  Se le asigna a Javier González Béjar.
-
-*  Se le asignan las etiquetas `MAINTENANCE` y `SONARCLOUD`.
-
-![image](https://github.com/user-attachments/assets/d9494f5a-cfe1-4677-b25a-774e764b931d)
+![Captura de pantalla 2024-12-22 124826](https://github.com/user-attachments/assets/9446c617-18a2-4a5e-ab39-4c7aa74c4e74)
 
 ## Importación del proyecto en SonarCloud
 
-*  Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/).
+*  Se accede a [https://www.sonarsource.com/products/sonarcloud/](https://www.sonarsource.com/products/sonarcloud/) y se hace Log in con GITHUB:
 
-![image](https://github.com/user-attachments/assets/d746bf0d-47eb-4635-8ae4-46b819c87879)
-
-*  Se pulsa en `Log in` para acceder a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/90d7203a-7572-4d97-8e55-9cbf04bf5cea)
-
-*  Se pulsa en `GITHUB` para acceder a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/b850f50c-7eca-47b5-8fd9-b33065dc0b2d)
-
-*  Se pulsa en `Authorize SonarQubeCloud` para acceder a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/f957b0c7-2c91-41f3-91b0-0a9da3fd70b8)
+![Captura de pantalla 2024-12-22 124929](https://github.com/user-attachments/assets/8ae6479c-f54f-4a5b-99fc-b8158268dd23)
 
 *  Se pulsa en `Import an organization` para acceder a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/6b0d355c-e7bc-4785-89e1-936d447bd1ac)
+![Captura de pantalla 2024-12-22 124949](https://github.com/user-attachments/assets/857e850e-4d0b-468c-971e-50a8f40d7e30)
 
-*  Se pulsa en `jgonzalerj` para acceder a la siguiente página:
+*  Se pulsa en `alberfdez1523` para acceder a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/92c0dc67-8e89-4d1c-a81f-186db9449ffd)
+![Captura de pantalla 2024-12-22 124959](https://github.com/user-attachments/assets/30d53442-9a40-4456-b94f-efb4216e49da)
 
 *  Se marca la opción `Only select repositories`.
 
 *  Se pulsa en `Select repositories`.
 
-*  Se selecciona `jgonzalerj/proyecto24-gc04`:
+*  Se selecciona `alberfdez1523/proyecto24-gc04` y se pulsa `Install`:
 
-![image](https://github.com/user-attachments/assets/171985e5-fe9d-4e38-8825-a16eec99dfb1)
+![Captura de pantalla 2024-12-22 125025](https://github.com/user-attachments/assets/79451cdf-08e3-4cbd-b7b4-148fc00d61b5)
 
-*  Se pulsa en `Install` para acceder a la siguiente página:
+*  Se dejan los campos `Name` y `Key` como vienen por defecto y en `Choose a plan`, se pulsa en `Select Free`:
 
-![image](https://github.com/user-attachments/assets/043ac4fd-e7f2-4ed5-90c0-387df24638cd)
+![Captura de pantalla 2024-12-22 125112](https://github.com/user-attachments/assets/16ec174b-8bd6-4f2c-9fd1-d9081c5bca0a)
 
-*  Se introduce la contraseña en `Password`.
+*  Al darle, se abre la siguiente pagina y se marca el proyecto `proyecto24-gc04`.
 
-*  Se pulsa en `Confirm` para acceder a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/7e13b763-b2fb-4b7d-a635-a0249f3f174e)
-
-*  Se dejan los campos `Name` y `Key` como vienen por defecto.
-
-*  En `Choose a plan`, se pulsa en `Select Free`:
-
-![image](https://github.com/user-attachments/assets/f59b135f-2036-4c13-82c3-751b55ceb8a9)
-![image](https://github.com/user-attachments/assets/0804b242-652c-41e8-95c2-5d48958b243a)
-
-*  Se pulsa en `Create Organization` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/4e9186c9-4687-4ed1-a5da-27077d8fa1fa)
-
-*  Se pulsa en `Analyze a new project` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/6cd3df29-6b0a-42df-8df3-d1fd8232feb7)
-
-*  Se marca el proyecto `proyecto24-gc04`.
+![Captura de pantalla 2024-12-22 125146](https://github.com/user-attachments/assets/67af642a-e99e-4aed-905a-42745fd4c26e)
 
 *  Se pulsa en `Set Up` y se accede a la siguiente página:
 
-![image](https://github.com/user-attachments/assets/be9042bf-da87-4582-972d-4ccfebc4d09e)
+![Captura de pantalla 2024-12-22 125211](https://github.com/user-attachments/assets/80425d2c-80e4-442e-b174-5afc0e583679)
 
 *  Se marca la opción `Previous version`.
 
 *  Se pulsa en `Create project`.
 
-## Configuración del método de análisis del proyecto
-
-*  Se accede a la página [https://sonarcloud.io/project/overview?id=jgonzalerj_proyecto24-gc04](https://sonarcloud.io/project/overview?id=jgonzalerj_proyecto24-gc04):
-
-![image](https://github.com/user-attachments/assets/29901ea7-06ae-4d92-8f16-cba018a10561)
-
-*  Se deja el cursor sobre `⚙️`, se pulsa en `Analysis Method` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/bf6cb27a-dd60-4ba4-9771-4b1ee0a6c652)
-
-*  Se pulsa en `With GitHub Actions` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/cf751ee5-4f9b-4386-9bd6-98f0096ad2ea)
-
-*  Se desmarca la opción `Switch off Automatic Analysis`.
-
-*  Se pulsa sobre `Settings > Secrets > Actions` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/dedffd00-d678-408c-b760-2a906c46e407)
-
-*  Se pulsa en `New repository secret` para acceder a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/6027ea4f-2d9d-429f-b484-da8057ad614d)
-
-*  Se introduce en `Name` el nombre `SONAR_TOKEN`.
-
-*  Se introduce en `Secret` el valor del token que se indica en la página de SonarCloud.
-
-*  Se pulsa en `Add secret` para añadir el valor del token como un secreto del repositorio.
-
-*  Se vuelve a la página de SonarCloud.
-
-*  Se selecciona `Other (for JS, TS, Go, Python, PHP, ...)` y `Windows` y se obtiene el siguiente contenido:
-
-![image](https://github.com/user-attachments/assets/8a6dff09-c05c-4018-9074-52ca863e9557)
-![image](https://github.com/user-attachments/assets/1683e6c2-3232-4f52-b58d-4465d34848df)
-
 ## Definición del flujo de trabajo
 
-*  Se accede a la página [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04):
+*  Se accede a la página [https://github.com/alberfdez1523/proyecto24-gc04](https://github.com/alberfdez1523/proyecto24-gc04):
 
-![image](https://github.com/user-attachments/assets/d98c82b4-d534-4526-81dd-4a1b931cd251)
+![Captura de pantalla 2024-12-22 125411](https://github.com/user-attachments/assets/5ed9e21e-f200-4b82-a9ea-f448bd9b8c8c)
 
-*  Se pulsa en `Add file` y en `Create new file` y se accede a la siguiente página:
+*  Se pulsa en `Add file` y en `Create new file` y se crean los siguientes archivos:
 
-![image](https://github.com/user-attachments/assets/35f5fc96-99f0-414b-a5b9-f2d214ac381c)
+*  build.yml:
 
 *  En `Name your file...` se introduce ".github/workflows/build.yml".
 
@@ -179,33 +94,21 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 ``` 
 
-*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana:
+*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana y se colocan los siguientes valores:
 
-![image](https://github.com/user-attachments/assets/4a5ff4b6-c922-4695-863c-ebd23ae936bc)
-
-*  En `Commit message` se introduce "GC04-348 Creation of .github/workflows/build.yml".
-
-*  Se marca la opción `Commit directly to the main branch`.
+![Captura de pantalla 2024-12-22 125537](https://github.com/user-attachments/assets/210a5a83-51d1-4b6c-9898-c13dd9476370)
 
 *  Se pulsa en `Commit changes`.
 
-## Configuración de los detalles del análisis
+*  build.yml:
 
-*  Se accede a la página [https://github.com/jgonzalerj/proyecto24-gc04](https://github.com/jgonzalerj/proyecto24-gc04):
-
-![image](https://github.com/user-attachments/assets/d98c82b4-d534-4526-81dd-4a1b931cd251)
-
-*  Se pulsa en `Add file` y en `Create new file` y se accede a la siguiente página:
-
-![image](https://github.com/user-attachments/assets/35f5fc96-99f0-414b-a5b9-f2d214ac381c)
-
-*  En `Name your file...` se introduce "sonar-project.properties".
+*  En `Name your file...` se introduce ".github/workflows/build.yml".
 
 *  Se introduce el siguiente contenido en este archivo:
 
 ```
-sonar.projectKey=jgonzalerj_proyecto24-gc04
-sonar.organization=jgonzalerj
+sonar.projectKey=alberfdez1523_proyecto24-gc04
+sonar.organization=alberfdez1523
 
 # This is the name and version displayed in the SonarCloud UI.
 #sonar.projectName=proyecto24-gc04
@@ -219,21 +122,17 @@ sonar.organization=jgonzalerj
 #sonar.sourceEncoding=UTF-8
 ``` 
 
-*  Se pulsa en `Commit changes...` y se accede a la siguiente ventana:
+*  Se pulsa en `Commit changes...` para acceder a la siguiente ventana y se colocan los siguientes valores:
 
-![image](https://github.com/user-attachments/assets/db40ac95-3191-4459-8d41-eab86e94ad0d)
-
-*  En `Commit message` se introduce "GC04-348 Creation of sonar-project.properties".
-
-*  Se marca la opción `Commit directly to the main branch`.
+![Captura de pantalla 2024-12-22 125845](https://github.com/user-attachments/assets/d453833d-b9cb-422f-96c9-c083278a86c9)
 
 *  Se pulsa en `Commit changes`.
 
 ## Ejecución del primer análisis del proyecto
 
-Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se ejecuta automáticamente el primer análisis. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio al acceder a [https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main](https://sonarcloud.io/summary/overall?id=jgonzalerj_proyecto24-gc04&branch=main):
+Al añadir los archivos `.github/workflows/build.yml` y `sonar-project.properties`, se comprueba que en SonarCloud se ejecuta automáticamente el primer análisis. Al finalizar, se obtiene la calidad del proyecto antes de realizar ningún cambio:
 
-![image](https://github.com/user-attachments/assets/546dc3d1-290f-4129-b552-17e5592a2cf9)
+![Captura de pantalla 2024-12-22 130105](https://github.com/user-attachments/assets/9a931460-e479-44ac-95d7-2855cdbf376a)
 
 Si se pulsa en `Issues`, se accede a una página en la que se muestra el listado de incidencias existentes:
 
